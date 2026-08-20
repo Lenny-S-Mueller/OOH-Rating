@@ -1,0 +1,295 @@
+"""
+All the functions for acquiring data for specified regions and preparing them for further processing
+"""
+import json
+import os
+import datetime as dt
+import numpy as np
+import requests
+from tqdm import tqdm
+import pandas as pd
+import geopandas as gp
+
+
+def add_region(neLat, neLng, swLat, swLng, name : str, replace = False):
+
+    """
+    Add a region to the list of areas stored in 'datasets/areas.json'
+    neLat : float -> northern latitude
+    neLng : float -> eastern longitude
+    swLat : float -> southern latitude
+    swLng : float -> western longitude
+    name : str -> name of the region to be added
+    """
+
+    with open("datasets/areas.json", 'r') as f:
+
+        areas = json.load(f)
+
+    if name.lower() in areas.keys():
+
+        print(f"Area already found: {name.lower()}")
+        print(areas[name])
+        print("Your coordinates:")
+        print(f"'neLat': {neLat}, 'neLng': {neLng}, 'swLat': {swLat}, 'swLng': {swLng}")
+
+        if replace is True:
+
+            overWrite = 'y'
+
+        else:
+
+            overWrite = input("Replace entry? [y/n]")
+
+
+        if overWrite == 'y':
+
+            areas[name] = {
+                "neLng": neLng,
+                "swLat": swLat,
+                "neLat": neLat,
+                "swLng": swLng
+                }
+
+            with open("datasets/areas.json", 'w') as f:
+
+                json.dump(areas, f, indent=4, sort_keys=True, ensure_ascii=False)
+
+            return print("Replaced entry!")
+        
+        elif overWrite == 'n':
+
+            return print("Not replaced!")
+
+                
+
+        else:
+
+            return print("Error: please enter vaild answer. [y/n]")
+
+    else:
+
+        areas[name] = {
+            "neLng": neLng,
+            "swLat": swLat,
+            "neLat": neLat,
+            "swLng": swLng
+            }
+
+        with open("datasets/areas.json", 'w') as f:
+                
+            json.dump(areas, f, indent=4, sort_keys=True, ensure_ascii=False)
+
+        print(f"Added new region: {name}")
+
+
+
+    return
+
+def load_area(name : str = 'None'):
+    """
+    Load the OOH-Billboards for a specified region.
+    Optionally they can be downloaded and will be stored in a JSON-file
+    name : str -> Name of the region to be loaded
+    """
+
+
+    with open("datasets/areas.json", 'r') as f:
+        areas = json.load(f)
+
+    try:
+
+        coords = areas[name.lower()]
+
+        print(f"Coordinates found: {name.lower()}")
+        print(coords)
+    
+    except KeyError:
+
+        print("Area is not in database, please try a different name or enter coordinates!")
+
+        return
+
+    url = "https://market.crossvertise.com/api-fd/v1/media/ooh/billboards"
+
+    params = coords
+
+
+    response = requests.get(
+                url,
+                params=params,
+                timeout = 1000
+                )
+
+    data = response.json()['data']
+
+    print(f"{len(data)} OOH-Advertisements were found.")
+
+    askForDownload = input("Do you want to download the information for all of them? [y/n]")
+
+
+    while True:
+
+        if askForDownload == 1 or askForDownload == 'y':
+
+            print("Download will be started...")
+            break
+
+        elif askForDownload == 0 or askForDownload == 'n':
+
+            print("Download aborted!")
+
+            return
+
+        else:
+
+            askForDownload = input("Unexpected input! Please answer with y/n.")
+
+            continue
+
+
+    ooh_ads = {}
+    for elem in data:
+        ooh_ads[f'{elem['billboardId']}'] = {}
+        ooh_ads[f'{elem['billboardId']}']['price'] = elem['pricePerDay']
+        ooh_ads[f'{elem['billboardId']}']['contacts'] = elem['contacts']
+        ooh_ads[f'{elem['billboardId']}']['name'] = elem['name']
+        ooh_ads[f'{elem['billboardId']}']['notAllowed'] = elem['produktsperrkategorien']
+        ooh_ads[f'{elem['billboardId']}']['type'] = elem['type']
+        ooh_ads[f'{elem['billboardId']}']['lighting'] = elem['lighting']
+        ooh_ads[f'{elem['billboardId']}']['location'] = elem['location']
+
+
+    key_list = list(ooh_ads.keys())
+    with tqdm(total = len(key_list), leave=False) as pbar:
+        while len(key_list) > 0:
+            try:
+                
+                for elem in key_list:
+                
+                    response = requests.get(f'{url}/{elem}', timeout = 1000)
+                    response.raise_for_status()
+                    x = response.json()['data']
+                    
+                    avail = []
+                    for i in x['availability']['decades']:
+
+                        avail.append([i['available'], i['decadeNumber']])
+                    
+                    ooh_ads[elem]['available'] = avail
+                    key_list.remove(elem)
+                    pbar.update(1)
+            except:
+                None
+
+   
+
+
+    print("Download successful! :)")
+
+
+    today_date = dt.date.today()
+    filename = f'{name}_{today_date}'
+    with open(f"datasets/{filename}.json", 'w') as f:
+        json.dump(ooh_ads, f, indent = 4, sort_keys = True, ensure_ascii = False)
+
+    print(f"Data saved successfully to 'datasets/{filename}.json")
+
+    return
+
+
+def prepare_data(name : str, date : str):
+    """
+    Data file stored in /datasets/ are loaded and prepared such that they can
+    be used for further applications, i.e. Analysis, Regression, Classification
+    """
+
+    file_present = f"{name}_{date}.npy" in os.listdir("datasets/prepared_data/")
+
+    if file_present:
+
+        print("There is already prepared data for this file!")
+        proceed = input("Proceed anyways? [y/n]")
+
+        if proceed == 'y':
+
+            print("Process started!")
+    
+        else:
+            return print("Process aborted.")
+
+    print(f"Load file: '{date}_{name}.json'...")
+    
+
+    with open(f"datasets/{date}_{name}.json", 'r') as f:
+        data = json.load(f)
+
+    print("Transform data...")
+
+    df = pd.DataFrame(data).T
+    df.reset_index(inplace = True)
+    df.rename(columns= {'index' : 'id'}, inplace = True)
+
+    points = gp.GeoDataFrame(
+    { 'id' : [id for id in df['id']]},
+    geometry = gp.points_from_xy(
+        [x['longitude'] for x in df['location']],
+        [x['latitude'] for x in df['location']]
+        ),
+        crs = 'EPSG:4326'
+        )
+
+    geo_frame = gp.GeoDataFrame(df.merge(points), geometry = 'geometry', crs = 'EPSG:4326')
+    geo_frame = geo_frame.to_crs(25832)
+
+    cols = ['price', 'contacts', ' TKP', 'counts',
+            'price10m', 'contacts10m', 'TKP10m', 'counts10m',
+            'price50m', 'contacts50m', 'TKP50m', 'counts50m',
+            'price100m', 'contacts100m', 'TKP100m', 'counts100m',
+            'price250m', 'contacts250m', 'TKP250m', 'counts250m',
+            'price500m', 'contacts500m', 'TKP500m', 'counts500m']
+
+    print("Search for nearby points...")
+
+    total = []
+    for index in geo_frame['id']:
+        id_list = []
+        for radius in [0, 10, 50, 100, 250, 500]:
+            nearby_ooh = gp.sjoin(geo_frame,
+            geo_frame,
+            predicate='dwithin',
+            distance = radius,
+            how= 'left')
+
+            id_list.append(nearby_ooh[nearby_ooh['id_left'] == index]['price_right'].mean())
+            id_list.append(nearby_ooh[nearby_ooh['id_left'] == index]['contacts_right'].mean())
+            id_list.append((nearby_ooh[nearby_ooh['id_left'] == index]['price_right'] / nearby_ooh[nearby_ooh['id_left'] == index]['contacts_right']).mean() * 1000)
+            id_list.append(len(nearby_ooh[nearby_ooh['id_left'] == index]))
+        total.append(id_list)
+
+    test_df = pd.DataFrame(np.array(total), columns = cols)
+    
+    print("Reshape into NumPy-Arrays...")
+
+    y = []
+    x = []
+    standort_id = []
+    arr_df = test_df.to_numpy()
+    for i in range(len(geo_frame)):
+        for j in range(len(geo_frame['available'][i])):
+            standort_id.append(geo_frame['id'][i])
+            y.append(np.array(geo_frame['available'][i])[j, 0])
+            x.append([arr_df[i], np.array(geo_frame['available'][i])[j, 1]])
+
+    x_in = np.array([
+        np.append(xx[0], xx[1])
+        for xx in x
+    ])
+    y = np.array(y)
+
+    
+    print(f"Save to 'datasets/prepared_data/{name}_{date}.npy'...")
+
+    np.save(f"datasets/prepared_data/{name}_{date}.npy", np.column_stack((x_in, y, standort_id)))
+
+    return print("Done! Data preparation finished.")

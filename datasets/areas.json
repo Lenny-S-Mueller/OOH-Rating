@@ -1,0 +1,26 @@
+{
+    "chemnitz": {
+        "neLat": 50.935,
+        "neLng": 13.065,
+        "swLat": 50.71,
+        "swLng": 12.71
+    },
+    "hamburg": {
+        "neLat": 53.75,
+        "neLng": 10.35,
+        "swLat": 53.45,
+        "swLng": 9.75
+    },
+    "schweinfurt": {
+        "neLat": 50.09,
+        "neLng": 10.3,
+        "swLat": 50.02,
+        "swLng": 10.19
+    },
+    "wetzlar": {
+        "neLat": 50.575,
+        "neLng": 8.515,
+        "swLat": 50.54,
+        "swLng": 8.465
+    }
+}
