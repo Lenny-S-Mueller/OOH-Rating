@@ -1,0 +1,13 @@
+##LINES
+lines.linewidth : 2 
+
+
+##FONT
+font.size : 14
+
+##AXES
+axes.spines.right : False
+axes.spines.top : False
+
+##ERRORBARS
+errorbar.capsize : 2

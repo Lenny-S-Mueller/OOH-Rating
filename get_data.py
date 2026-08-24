@@ -218,10 +218,10 @@ def prepare_data(name : str, date : str):
         else:
             return print("Process aborted.")
 
-    print(f"Load file: '{date}_{name}.json'...")
+    print(f"Load file: '{name}_{date}.json'...")
     
 
-    with open(f"datasets/{date}_{name}.json", 'r') as f:
+    with open(f"datasets/{name}_{date}.json", 'r') as f:
         data = json.load(f)
 
     print("Transform data...")

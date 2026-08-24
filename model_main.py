@@ -44,6 +44,7 @@ def _plot_pr_curve(y_true, predicted_prob, filename):
     Plot of the Precision-Recall-Curve for a set of labels and 
     predicted probabilities of two classes
     """
+    plt.style.use("plot_layout.mplstyle")
     fig, ax = plt.subplots(1, 2, layout = 'constrained', figsize = (12, 5))
 
     precision, recall, thresholds = precision_recall_curve(y_true, predicted_prob)
@@ -72,6 +73,29 @@ def _plot_pr_curve(y_true, predicted_prob, filename):
     plt.savefig(f"models/plots/{filename}_pr_curve.pdf")
     print(f"PR-Curve plotted to /models/plots/{filename}_pr_curve.pdf")
 
+def _plot_bars(filename, r2, roc, pr, base):
+    """
+    Bar plot of different metrics compared to baseline
+    """
+    plt.style.use("plot_layout.mplstyle")
+    fig, ax = plt.subplots(layout = 'constrained')
+    ax.grid()
+
+    x_values = np.array([0, 1, 2.5, 3.5, 5, 6])
+    x_labels = ['R2-Score', 'ROC-AUC', 'PR-AUC']
+
+    heights = np.array([r2.mean(), base, roc.mean(), 0.5, pr.mean(), 1 - base])
+    errors = np.array([r2.std(), np.nan, roc.std(), np.nan, pr.std(), np.nan])
+    colors = np.array(['tab:blue', 'black', 'tab:orange', 'black', 'tab:green', 'black'])
+    ax.bar(x_values, heights, width = 0.5, color = colors)
+    ax.set_xticks([0.5, 3, 5.5])
+    ax.set_xticklabels(x_labels)
+    ax.errorbar(x_values, heights, yerr = errors,
+                fmt = '', linestyle = '', elinewidth = 1, ecolor = 'black')
+    ax.set_ylabel(r"Score [mean $\pm$ std.]")
+    ax.set_ylim(0, 1.05)
+    ax.set_title(f"{filename} (based on 10 sims)")
+    fig.savefig(f"models/plots/{filename}_bar_plots.pdf")
 
 def init_model(model_type : str = 'classifier', loadfile : str = 'None'):
     """
@@ -127,36 +151,53 @@ def area_analysis( area : str, model_type : str = 'classifier'):
 
     x_data, y_data, standort_id = _load_data(data)
 
-    x_train, x_test, y_train, y_test = train_test_split(x_data, y_data, test_size=0.2, random_state=42)
+    x_train, x_test, y_train, y_test = train_test_split(x_data, y_data,
+                                                        test_size=0.2, random_state=42)
 
     print(f"\033[95m{area}\033[0m: {len(np.unique(standort_id))} places")
     print(f"{len(standort_id)} samples")
     print(f"Booking rate: {(1 - y_data.mean()) * 100 :.2f}%")
     print("")
 
-    model.fit(x_train, y_train)
-    print(f"\033[92mMixed splits\033[0m: ({len(y_train)} train / {len(y_test)} test)")
-    print(f"Training score = {model.score(x_train, y_train) :.3f}")
-    print(f"Testing score = {model.score(x_test, y_test) :.3f}")
-    _print_confusion_matrix(y_test, model.predict(x_test))
-    print("")
+    #Mixed split
 
-    gss = GroupShuffleSplit(
-        n_splits=1,
-        test_size=0.2,
-        random_state=42
-        )
+    # model.fit(x_train, y_train)
+    # print(f"\033[92mMixed splits\033[0m: ({len(y_train)} train / {len(y_test)} test)")
+    # print(f"Training score = {model.score(x_train, y_train) :.3f}")
+    # print(f"Testing score = {model.score(x_test, y_test) :.3f}")
+    # _print_confusion_matrix(y_test, model.predict(x_test))
+    # print("")
+    score_list = np.empty(10)
+    roc_list = np.empty(10)
+    pr_list = np.empty(10)
 
-    train_idx, test_idx = next(
-        gss.split(x_data, y_data, groups=standort_id)
-        )
+    for i in range(10):
+        gss = GroupShuffleSplit(
+            n_splits=1,
+            test_size=0.2,
+            random_state=i
+            )
 
-    x_train, x_test = x_data[train_idx], x_data[test_idx]
+        train_idx, test_idx = next(
+            gss.split(x_data, y_data, groups=standort_id)
+            )
 
-    y_train, y_test = y_data[train_idx], y_data[test_idx]
+        x_train, x_test = x_data[train_idx], x_data[test_idx]
 
-    model.fit(x_train, y_train)
-    print(f"\033[92mGroupShuffle splits\033[0m: ({len(y_train)} train / {len(y_test)} test)")
+        y_train, y_test = y_data[train_idx], y_data[test_idx]
+
+        model.fit(x_train, y_train)
+
+        roc_auc = roc_auc_score(y_test, model.predict_proba(x_test)[:, 1])
+        pr_auc = average_precision_score(
+                (y_test == 0).astype(int),
+                model.predict_proba(x_test)[:, 0]
+                )
+        score_list[i] = model.score(x_test, y_test)
+        roc_list[i] = roc_auc
+        pr_list[i] = pr_auc
+
+    print(f"\033[92mGroupShuffle-Splits example\033[0m: ({len(y_train)} train / {len(y_test)} test)")
     print(f"Training score = {model.score(x_train, y_train) :.3f}")
     print(f"Testing score = {model.score(x_test, y_test) :.3f}")
     _print_confusion_matrix(y_test, model.predict(x_test))
@@ -169,6 +210,7 @@ def area_analysis( area : str, model_type : str = 'classifier'):
             )
     print(f"\033[94mROC-AUC\033[0m: {roc_auc:.3f}, \033[94mPR-AUC\033[0m: {pr_auc:.3f}")
     _plot_pr_curve((y_test== 0).astype(int), model.predict_proba(x_test)[:, 0], area)
+    _plot_bars(area, score_list, roc_list, pr_list, (y_test == 1).mean())
     print("")
 
     feature_imp = model.feature_importances_

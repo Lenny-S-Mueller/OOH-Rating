@@ -1,0 +1,7631 @@
+{
+    "000b7b67-1595-3172-f1cc-8915f559df86": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 65904,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.567169138,
+            "longitude": 8.5004621198,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str.  18/We.re. CS",
+        "notAllowed": [],
+        "price": 42.32,
+        "type": "GF"
+    },
+    "005b943b-70ee-0ca1-f739-461cda982703": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                false,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 91524,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5735225922,
+            "longitude": 8.4927156195,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str./Linsenberg (1/3)",
+        "notAllowed": [],
+        "price": 44.1,
+        "type": "GF"
+    },
+    "015fcc56-e51a-70c9-b2da-8711b8817eee": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 33672,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.5507193508,
+            "longitude": 8.5021667565,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Bergstr. 4",
+        "notAllowed": [
+            "Alkohol",
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 37.96,
+        "type": "GF"
+    },
+    "01f909c9-13b5-0fcd-6891-7855e03d54c3": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 13824,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.566489423,
+            "longitude": 8.5014232434,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Philipstr./Niedergirmeser Weg (2/3)",
+        "notAllowed": [],
+        "price": 11.45,
+        "type": "GF"
+    },
+    "04294081-a087-8965-ee5c-2800c9f2a7ab": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 35064,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.550021342,
+            "longitude": 8.473863596,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Westendstr. 2-4 /Rewe/geg. Eingang/mte (1/2)",
+        "notAllowed": [],
+        "price": 23.63,
+        "type": "GF"
+    },
+    "063784a9-e7ab-bd63-be2a-a7b7551506b3": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 25260,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.562532903,
+            "longitude": 8.506673701,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Garbenheimer Str. geg.  12 (1/2)",
+        "notAllowed": [],
+        "price": 14.7,
+        "type": "GF"
+    },
+    "0845d01d-3221-08cd-9b42-3bbe33c75260": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 59148,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.568114208,
+            "longitude": 8.502053689,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Niedergirmeser Weg 15",
+        "notAllowed": [
+            "Alkohol",
+            "Sexismus"
+        ],
+        "price": 34.34,
+        "type": "GF"
+    },
+    "08e6dbac-b844-d630-ffe3-b0bd29331e70": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 57144,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.55919094,
+            "longitude": 8.490551063,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Altenberger Str. 6 VS",
+        "notAllowed": [
+            "Bau-Märkte und Hobbygeschäfte"
+        ],
+        "price": 47.36,
+        "type": "GF"
+    },
+    "0a696d1a-e644-db52-c3b6-1c73114edcd2": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 35508,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5693230056,
+            "longitude": 8.5053387657,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Gabelsberger Str. / Philippstr. rechts (2/2)",
+        "notAllowed": [],
+        "price": 18.06,
+        "type": "GF"
+    },
+    "0e5a8e81-6d89-1fc1-3203-2feb53a6a1d8": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 49116,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5638643944,
+            "longitude": 8.4992107637,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Gloelstr., Zufahrt Zollamt (1/2)",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 22.68,
+        "type": "GF"
+    },
+    "107a6619-bb45-d201-2595-8b9ac8477276": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 94896,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.551882321,
+            "longitude": 8.496209512,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Ernst-Leitz-Str. 39-41  re.",
+        "notAllowed": [],
+        "price": 49.56,
+        "type": "GF"
+    },
+    "12dda205-bcaa-2240-4241-c18266e924e8": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 14088,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5665014554,
+            "longitude": 8.5013701022,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Philipstr./Niedergirmeser Weg (1/3)",
+        "notAllowed": [],
+        "price": 11.45,
+        "type": "GF"
+    },
+    "1379c014-135e-5f62-3c3a-8a860852099e": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 12336,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5525753411,
+            "longitude": 8.5008497536,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Nauborner Str. geg. Schillerplatz   2",
+        "notAllowed": [],
+        "price": 11.76,
+        "type": "GZ"
+    },
+    "186dffa5-889e-4f72-4400-7997c37ee660": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 47820,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.562765315,
+            "longitude": 8.5073498218,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Garbenheimer Str. 16",
+        "notAllowed": [],
+        "price": 20.27,
+        "type": "GZ"
+    },
+    "18d5a2f0-72ca-2822-525c-3084cb9b7d64": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 91344,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5607673707,
+            "longitude": 8.5020212423,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Brückenstr.   5/Bahnhofstr.",
+        "notAllowed": [],
+        "price": 30.24,
+        "type": "GZ"
+    },
+    "1b3a19ab-1fac-41b8-0ceb-b591c777e13e": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 46848,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.57455832,
+            "longitude": 8.49153569,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str. 94",
+        "notAllowed": [],
+        "price": 33.39,
+        "type": "GF"
+    },
+    "1c6ecc3a-acae-b602-d51f-b12543f0362d": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 20616,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.5656349686,
+            "longitude": 8.5041676917,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Bf, Bstg., Gl. 5B",
+        "notAllowed": [
+            "Parteienwerbung",
+            "Touristik"
+        ],
+        "price": 17.22,
+        "type": "GF"
+    },
+    "1c8d143c-c15a-5b57-77cf-c6ea2f883ceb": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 42252,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5618634577,
+            "longitude": 8.4828333557,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Am Trauar  70/Hohe Str. li. (1/2)",
+        "notAllowed": [],
+        "price": 21.42,
+        "type": "GF"
+    },
+    "1c8d9ce2-bb80-c81a-8593-ec51de03b171": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 3144,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.548988342285,
+            "longitude": 8.476959228516,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "An der Kommandantur 5/Lidl Westendstr/geg.Eing/Sicht KiK",
+        "notAllowed": [],
+        "price": 10.29,
+        "type": "GF"
+    },
+    "1d13c4a4-2de4-2316-e404-f6bea10e0099": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 49212,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.56884116,
+            "longitude": 8.502833916,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Gabelsbergerstr.  / Niedergirmeser Weg (2/2)",
+        "notAllowed": [
+            "Alkohol"
+        ],
+        "price": 30.98,
+        "type": "GF"
+    },
+    "20687351-c4ee-07ca-fbcf-9f15fa5462c6": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 25344,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5670064907,
+            "longitude": 8.5010837764,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Niedergirmeser Weg   3/Carolinenweg re. (2/2)",
+        "notAllowed": [],
+        "price": 18.38,
+        "type": "GF"
+    },
+    "20995d4e-6678-f882-425b-aab072228997": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 59988,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5732800011,
+            "longitude": 8.493125027,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str/Ecke Linsenberg 15",
+        "notAllowed": [],
+        "price": 28.56,
+        "type": "GF"
+    },
+    "216fe1bd-6b94-5ca4-c597-7a79e0d45cac": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 14604,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5664819694,
+            "longitude": 8.501502201,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Philipstr./Niedergirmeser Weg (3/3)",
+        "notAllowed": [],
+        "price": 11.45,
+        "type": "GF"
+    },
+    "217f3387-5767-a34e-f7fa-6c1032346e37": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 11484,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5479927514,
+            "longitude": 8.475364577,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Westendstr. Nh. An der Kommandantur",
+        "notAllowed": [],
+        "price": 11.45,
+        "type": "GF"
+    },
+    "22fe1537-5d5a-49b0-5991-6cc0616be54b": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 8196,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.549275,
+            "longitude": 8.473744,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Westendstr. 2-4 /Rewe/neb. Getränkemarkt (rts)",
+        "notAllowed": [],
+        "price": 23.63,
+        "type": "GF"
+    },
+    "25c8c6e9-55db-7add-ace9-d0cecaa54960": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                false,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 98748,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.550736728,
+            "longitude": 8.502086926,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Nauborner Str/Bergstr 4",
+        "notAllowed": [
+            "Alkohol",
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 51.14,
+        "type": "GF"
+    },
+    "28ee0a2f-7482-dc64-5f7f-87946d490941": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 45240,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5571933109,
+            "longitude": 8.505927554,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Wöllbachertorstr.  20",
+        "notAllowed": [],
+        "price": 17.54,
+        "type": "GZ"
+    },
+    "2dc66e84-5ee5-64fd-157e-ff03fc32865c": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 30120,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5506188837,
+            "longitude": 8.4895827994,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Ernst-Leitz-Str. geg.  83/Magdalenenhäuser Weg re. (3/3)",
+        "notAllowed": [],
+        "price": 17.33,
+        "type": "GF"
+    },
+    "2e0c76ac-912b-b6c8-57c5-6b8260f2a33a": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 43716,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5683804854,
+            "longitude": 8.5049436428,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Philipsstr.   2 re.",
+        "notAllowed": [
+            "Energieversorgungsbetriebe",
+            "Öffentliche und private Dienstleistungen",
+            "Parteienwerbung"
+        ],
+        "price": 23.94,
+        "type": "GF"
+    },
+    "32ab2934-edbe-ffdc-bebc-9a2f5aef7b34": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 8196,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.54917,
+            "longitude": 8.473832,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Westendstr. 2-4 /Rewe/neb. Getränkemarkt (lks)",
+        "notAllowed": [],
+        "price": 23.63,
+        "type": "GF"
+    },
+    "337e9be8-6a2f-c6f6-54c6-554099b4fe60": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 8196,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.549612,
+            "longitude": 8.473771,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Westendstr. 2-4 /Rewe/geg. Eingang/rts (Sicht Eingang)",
+        "notAllowed": [],
+        "price": 23.63,
+        "type": "GF"
+    },
+    "343167db-e373-321b-74a9-41b61ba937f4": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 36780,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5693305653,
+            "longitude": 8.5054007918,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Gabelsberger Str. / Philippstr. links (1/2)",
+        "notAllowed": [],
+        "price": 19.64,
+        "type": "GF"
+    },
+    "370204cb-79af-d270-831a-91d9c747f337": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 34308,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5688197,
+            "longitude": 8.502871924,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Gabelsbergerstr.  / Niedergirmeser Weg (1/2)",
+        "notAllowed": [
+            "Alkohol"
+        ],
+        "price": 26.04,
+        "type": "GF"
+    },
+    "3d0c8496-4d3b-28e5-0f1a-15716c03af60": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                false,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 55092,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5598048335,
+            "longitude": 8.4868082218,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Altenberger Str. geg.  35 (1/2)",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 30.98,
+        "type": "GF"
+    },
+    "44258727-dd86-2778-73fd-90058bd7c554": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 45672,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5479991795,
+            "longitude": 8.5054914693,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Stoppelberger Hohl/Alemannenweg",
+        "notAllowed": [],
+        "price": 20.27,
+        "type": "GZ"
+    },
+    "44faaefd-466a-68fc-ebbc-8c8da5971aea": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 35304,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.567169138,
+            "longitude": 8.5004621198,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str.  18/We.li. CS",
+        "notAllowed": [],
+        "price": 38.33,
+        "type": "GF"
+    },
+    "4585007d-fdf7-8314-f115-dfc081f3fe9f": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 3984,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5640184751,
+            "longitude": 8.4997366369,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Gloelstr./Zuf. Zollamt PP",
+        "notAllowed": [],
+        "price": 11.45,
+        "type": "GF"
+    },
+    "461ddf02-5493-d8b1-8bb0-18b57e8dc1ed": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 44388,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.563645303,
+            "longitude": 8.510009043,
+            "postalCode": "35582",
+            "town": "Wetzlar"
+        },
+        "name": "Garbenheimer Str/neb. Nr. 20/WE rts (City-Star)",
+        "notAllowed": [],
+        "price": 33.81,
+        "type": "GF"
+    },
+    "4693189a-d21f-4dd7-7492-a16e0d179aa7": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 49692,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.573533771,
+            "longitude": 8.4928126819,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str./Linsenberg (3/3)",
+        "notAllowed": [],
+        "price": 22.68,
+        "type": "GF"
+    },
+    "48273dcd-c64e-cba4-f3e0-ed469d4e7a5a": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 17436,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5510708763,
+            "longitude": 8.4681341601,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Alte Str. neb.  1-3 (2/2)",
+        "notAllowed": [],
+        "price": 11.97,
+        "type": "GF"
+    },
+    "49831c6d-907e-beee-f654-964655e0f9fc": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 26472,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5638852581,
+            "longitude": 8.4992159531,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Gloelstr., Zufahrt Zollamt (2/2)",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 14.7,
+        "type": "GF"
+    },
+    "4a6dc3bb-6f6c-e909-4338-ce62b35fa673": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 8196,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.549612,
+            "longitude": 8.473771,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Westendstr. 2-4 /Rewe/geg. Eingang/rts (Sicht Getränkemarkt)",
+        "notAllowed": [],
+        "price": 23.63,
+        "type": "GF"
+    },
+    "4b69cdaf-0adb-d63f-ee8a-0d4593a1e49b": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 150000,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.557734109,
+            "longitude": 8.497499745,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Karl-Kellner-Ring/Langgasse 71",
+        "notAllowed": [],
+        "price": 55.39,
+        "type": "GF"
+    },
+    "4f995338-c49d-b81b-3915-216d36569ad1": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 49188,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.569715466,
+            "longitude": 8.5069700517,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Gabelsberger Str.  51",
+        "notAllowed": [],
+        "price": 20.27,
+        "type": "GZ"
+    },
+    "51c1dcde-8eed-6613-bc51-08e87214510d": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 166728,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.554042724,
+            "longitude": 8.4969640785,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Karl-Kellner-Ring/Abf. Stadion saw.",
+        "notAllowed": [],
+        "price": 57.44,
+        "type": "GF"
+    },
+    "524b3257-617f-e6c8-9bb8-342e913b93ce": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 14916,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5619642002,
+            "longitude": 8.4960366972,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Moritz-Budge-Str.   3",
+        "notAllowed": [],
+        "price": 11.76,
+        "type": "GZ"
+    },
+    "5662c12d-88a5-2130-8d8b-e81f3a47556d": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 10584,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.54772998,
+            "longitude": 8.476012299,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Westendstr.   3 geg. dm und KIK",
+        "notAllowed": [],
+        "price": 11.45,
+        "type": "GF"
+    },
+    "58e1e6dd-c093-3d72-df71-499507d0fe52": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 41400,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.574487961,
+            "longitude": 8.491629962,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str 100 (1/2)",
+        "notAllowed": [],
+        "price": 24.68,
+        "type": "GF"
+    },
+    "5dd1e216-9de8-5f78-d3e9-05802ff57dbe": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 127452,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5736385299,
+            "longitude": 8.4920455702,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str. geg.  90",
+        "notAllowed": [],
+        "price": 41.69,
+        "type": "GZ"
+    },
+    "600817ea-87b8-1739-4b6f-7cf77fdf5031": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 26088,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.562543899,
+            "longitude": 8.506704302,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Garbenheimer Str. geg.  12 (2/2)",
+        "notAllowed": [],
+        "price": 14.7,
+        "type": "GF"
+    },
+    "634c06e9-8d7d-306d-b21a-d98109330244": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 11184,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5536307372,
+            "longitude": 8.4988296155,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Steighausplatz neb.  25",
+        "notAllowed": [],
+        "price": 11.76,
+        "type": "GZ"
+    },
+    "640fc372-a5a1-3436-3f9c-10f762db0f3b": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 39564,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5640448813,
+            "longitude": 8.5108849034,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Garbenheimer Str. Nh.  15 saw.",
+        "notAllowed": [],
+        "price": 20.06,
+        "type": "GF"
+    },
+    "653daaf9-52e7-bd04-96a5-14fe221a982a": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                false,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 65928,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.5685785289,
+            "longitude": 8.4995021112,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str. / Röchlingstr. 1",
+        "notAllowed": [],
+        "price": 39.8,
+        "type": "GF"
+    },
+    "6881bf3a-a451-a8f6-012c-c44c5dcc0cea": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 77556,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5501953731,
+            "longitude": 8.4775292873,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Braunfelser Str.  81",
+        "notAllowed": [],
+        "price": 26.36,
+        "type": "GZ"
+    },
+    "68c485cc-d04d-add8-8b04-c9acbbc9ec13": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 37860,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5590544582,
+            "longitude": 8.4934619442,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Moritz-Budge-Str.  39",
+        "notAllowed": [
+            "Tabak"
+        ],
+        "price": 17.54,
+        "type": "GZ"
+    },
+    "6949b737-194f-ce18-3787-4f85917bf6dc": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 11196,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5714287289,
+            "longitude": 8.4990636325,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Formerstr.  34",
+        "notAllowed": [],
+        "price": 11.76,
+        "type": "GZ"
+    },
+    "6aa513f7-f811-36f9-3c45-d7fd0b8f5041": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 14592,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5742289864,
+            "longitude": 8.5027810994,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Elisabethenstr.  29",
+        "notAllowed": [],
+        "price": 11.76,
+        "type": "GZ"
+    },
+    "6abadfd2-b719-362d-5fa4-ef1c71c632f3": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 42144,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.562554717,
+            "longitude": 8.507329272,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Garbenheimer Str. 16 - oben",
+        "notAllowed": [],
+        "price": 31.82,
+        "type": "GF"
+    },
+    "6ac6f36a-996f-bcfb-39e4-bfaad4605420": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 53136,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5735286607,
+            "longitude": 8.4927650727,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str./Linsenberg (2/3)",
+        "notAllowed": [],
+        "price": 26.88,
+        "type": "GF"
+    },
+    "6c127782-9080-6195-3b7f-8ad9a87a8454": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 22272,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5658900392,
+            "longitude": 8.5149529763,
+            "postalCode": "35583",
+            "town": "Wetzlar"
+        },
+        "name": "Garbenheimer Str/DB-Gelände",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 14.18,
+        "type": "GF"
+    },
+    "6f49f15f-5877-5e74-a57b-9cc92d11d927": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 45840,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.563557883,
+            "longitude": 8.509543745,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Garbenheimer Str/geg. Nr. 20/WE rts (City-Star)",
+        "notAllowed": [],
+        "price": 33.81,
+        "type": "GF"
+    },
+    "70363235-4f8d-b0ad-72ee-d5904f6d2793": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 27324,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5505883133,
+            "longitude": 8.4894936159,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Ernst-Leitz-Str. geg.  83/Magdalenenhäuser Weg li. (1/3)",
+        "notAllowed": [],
+        "price": 17.33,
+        "type": "GF"
+    },
+    "7381dcf4-5b3a-150b-a382-fdf7ddfce460": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 116472,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.573403183,
+            "longitude": 8.492423985,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str  57 aw",
+        "notAllowed": [
+            "Alkohol"
+        ],
+        "price": 65.63,
+        "type": "GF"
+    },
+    "7615b513-739f-270f-ec7d-0bdecbca953f": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 3084,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.565395063,
+            "longitude": 8.5126385067,
+            "postalCode": "35583",
+            "town": "Wetzlar"
+        },
+        "name": "Garbenheimer Str.  30/Wolfg.-Kühle-Str./We.li. CS",
+        "notAllowed": [],
+        "price": 34.55,
+        "type": "GF"
+    },
+    "79bbb90a-c2d3-cd77-8c3d-eda73cbc3575": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 21852,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5640184751,
+            "longitude": 8.4997366369,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Gloelstr./Zuf. Zollamt PP/Si. Brücke",
+        "notAllowed": [],
+        "price": 13.13,
+        "type": "GF"
+    },
+    "7d136013-940f-efd7-69f5-ff8cb263ed2b": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 31068,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5503497166,
+            "longitude": 8.4845447727,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Braunfelser Str./Siegmund-Hiepe-Str.",
+        "notAllowed": [],
+        "price": 14.28,
+        "type": "GZ"
+    },
+    "7f9384bf-50d7-e075-7acf-5c1f21602b5a": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 55320,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.557026814,
+            "longitude": 8.4966315804,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Karl-Kellner-Ring 15a / Neustadt",
+        "notAllowed": [],
+        "price": 33.08,
+        "type": "GF"
+    },
+    "801cad9a-acb8-ff02-b64e-d75580948b81": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 15456,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5723072008,
+            "longitude": 8.50293577,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Niedergirmeser Weg  74",
+        "notAllowed": [],
+        "price": 11.76,
+        "type": "GZ"
+    },
+    "81753cc3-aa14-3597-a5d2-6fdc5a1a8248": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 42492,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.561746755,
+            "longitude": 8.505534148,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Garbenheimer Str  12",
+        "notAllowed": [],
+        "price": 28.35,
+        "type": "GF"
+    },
+    "8aee8180-6ba6-a87f-7e80-c3991ce44861": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 65736,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.5588974002,
+            "longitude": 8.4928487864,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Dillufer   2 re/Neustädter Platz nh",
+        "notAllowed": [],
+        "price": 38.9,
+        "type": "GF"
+    },
+    "8c2c8265-f613-34ae-ab71-ca1b04d0f02d": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 40836,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5597901394,
+            "longitude": 8.4868818149,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Altenberger Str. geg.  35 (2/2)",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 22.47,
+        "type": "GF"
+    },
+    "8d3cdc02-7fa1-1397-bfa7-41e3bc400e69": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 41472,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.550166198,
+            "longitude": 8.489228227,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Magdalenenhäuser Weg 1/Ernst-Leitz-Str",
+        "notAllowed": [],
+        "price": 21.42,
+        "type": "GF"
+    },
+    "90ac5f4a-3d14-6747-c4ae-76c5b7250e40": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 42492,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5592937572,
+            "longitude": 8.4883917309,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Altenberger Str./Bahnüberg.",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 21.95,
+        "type": "GF"
+    },
+    "9740a875-6360-96f5-48f8-353596c1452b": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 8196,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.549608,
+            "longitude": 8.472997,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Westendstr. 2-4 /Rewe/lks vom Eingang (rts)",
+        "notAllowed": [],
+        "price": 23.63,
+        "type": "GF"
+    },
+    "9819c561-7a3f-1b8c-200b-5577daa256e9": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                false,
+                31
+            ],
+            [
+                false,
+                32
+            ],
+            [
+                false,
+                33
+            ],
+            [
+                false,
+                34
+            ]
+        ],
+        "contacts": 60360,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.57226142,
+            "longitude": 8.49510329,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str. (B 277) / Siechhof 1",
+        "notAllowed": [],
+        "price": 37.91,
+        "type": "GF"
+    },
+    "988247f7-2485-1fe3-cdb5-6e642d54d94b": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 30600,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.562019682,
+            "longitude": 8.4826878458,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hohe Str. Nh.  70/Am Trauar",
+        "notAllowed": [],
+        "price": 16.28,
+        "type": "GF"
+    },
+    "99471de3-800b-9866-03fc-907b36c9a6d0": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 85992,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.567659692,
+            "longitude": 8.501686469,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Niedergirmeser Weg   9",
+        "notAllowed": [],
+        "price": 48.62,
+        "type": "GF"
+    },
+    "9a56ed7b-7089-176f-d8d9-124329381d6c": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 56532,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.55713395,
+            "longitude": 8.496219087,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Neustadt / Karl-Kellner-Ring 15a",
+        "notAllowed": [],
+        "price": 36.65,
+        "type": "GF"
+    },
+    "9d21e050-b550-0de0-8df8-64095d2660ae": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                false,
+                34
+            ]
+        ],
+        "contacts": 95268,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.55919094,
+            "longitude": 8.490551063,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Altenberger Str. 6 RS",
+        "notAllowed": [
+            "Bau-Märkte und Hobbygeschäfte"
+        ],
+        "price": 65.42,
+        "type": "GF"
+    },
+    "9e3c9c7d-e673-5687-8003-1f20fcb4db26": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 45228,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.546527786,
+            "longitude": 8.5073732813,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Stoppelberger Hohl Nh. Römerstr.",
+        "notAllowed": [],
+        "price": 17.54,
+        "type": "GZ"
+    },
+    "9e40f725-4603-b491-245c-472d2a511657": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 23748,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.560966582,
+            "longitude": 8.50445481,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Garbenheimer Str. geg.   4 (1/2)",
+        "notAllowed": [],
+        "price": 13.86,
+        "type": "GF"
+    },
+    "9f851129-ee60-287a-c558-b8e67384834f": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 44388,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.5635574902,
+            "longitude": 8.5095401367,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Garbenheimer Str/geg. Nr. 20/WE lks (City-Star)",
+        "notAllowed": [],
+        "price": 33.81,
+        "type": "GF"
+    },
+    "a015a945-a43b-217a-9e4c-bd1872520a7f": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 4296,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5510470796,
+            "longitude": 8.4797727875,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Siegmund-Hiepe-Str. 19",
+        "notAllowed": [],
+        "price": 10.29,
+        "type": "GF"
+    },
+    "a0c6e312-4aac-c77e-c7a6-3dceb20755ef": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 20616,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.5656068819,
+            "longitude": 8.503568293,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Bf, Bstg., Gl. 5D",
+        "notAllowed": [
+            "Parteienwerbung",
+            "Touristik"
+        ],
+        "price": 17.22,
+        "type": "GF"
+    },
+    "a135f05a-5a74-d606-2cb8-fad0954434a3": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 75792,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.5569399019,
+            "longitude": 8.4972108342,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Karl-Kellner-Ring  16a/Neustadt gg",
+        "notAllowed": [
+            "Textilien und Bekleidung"
+        ],
+        "price": 41.84,
+        "type": "GF"
+    },
+    "a32fd2f9-5286-12e1-e154-535bc3e9a2f9": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                false,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                false,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 191712,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5593531,
+            "longitude": 8.49763249,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Sophienstr. 3 / Giebel li.",
+        "notAllowed": [],
+        "price": 62.06,
+        "type": "GF"
+    },
+    "a3f45d2d-f6d8-efd1-982a-bde8b33577f1": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 28152,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5506015214,
+            "longitude": 8.4895407222,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Ernst-Leitz-Str. geg.  83/Magdalenenhäuser Weg mi. (2/3)",
+        "notAllowed": [],
+        "price": 15.33,
+        "type": "GF"
+    },
+    "a66b0da5-cb36-d259-5ea6-17886ab37f1c": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 102936,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.57438174,
+            "longitude": 8.491435392,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str  65 aw",
+        "notAllowed": [],
+        "price": 59.38,
+        "type": "GF"
+    },
+    "aaf79aa1-b4ea-e933-a068-b5943def9140": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 156444,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.557171927,
+            "longitude": 8.4969407417,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Karl-Kellner-Ring 17a",
+        "notAllowed": [
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 61.53,
+        "type": "GF"
+    },
+    "b0d4bfca-b566-45cc-9421-028b8695eec0": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 6252,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5478281738,
+            "longitude": 8.476468306,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Westendstr. 3/bei dm-Markt (Zufahrt Lidl) (1/2)",
+        "notAllowed": [],
+        "price": 10.29,
+        "type": "GF"
+    },
+    "b231fb1e-6320-d997-afaf-07e0e8ff6df6": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 24036,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.561002364,
+            "longitude": 8.504497725,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Garbenheimer Str. geg.   4 (2/2)",
+        "notAllowed": [],
+        "price": 13.86,
+        "type": "GF"
+    },
+    "b5671282-49a9-7934-c3b5-8d1b8c5a247f": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 17292,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5706128181,
+            "longitude": 8.5076344013,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Dammstr./Zelterstr.",
+        "notAllowed": [],
+        "price": 11.97,
+        "type": "GF"
+    },
+    "b6daa7ca-503b-1c53-84ca-ba5198dbfa30": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 39120,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5641241689,
+            "longitude": 8.5002212975,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Bahnhofstr. geg. 39 (Zollamt) neb. Gloelstr.",
+        "notAllowed": [],
+        "price": 17.54,
+        "type": "GZ"
+    },
+    "b84da575-ee81-8b2e-ada7-c19219c0ae74": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 66600,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.5696084625,
+            "longitude": 8.5057622194,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hans-Breuer-Str/Gabelsberger Str",
+        "notAllowed": [
+            "Bau-Märkte und Hobbygeschäfte"
+        ],
+        "price": 38.9,
+        "type": "GF"
+    },
+    "b99d2cfa-8324-2d2d-87b4-f57abff01bba": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 26100,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5539904407,
+            "longitude": 8.5105397366,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Frankfurter Str.  21/PP",
+        "notAllowed": [
+            "Alkohol",
+            "Lotterien / Spielgemeinschaften",
+            "Parteienwerbung",
+            "Tabak"
+        ],
+        "price": 14.7,
+        "type": "GF"
+    },
+    "b9d32abe-a278-b890-b91f-27d895b00ae3": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 4236,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.549076080322,
+            "longitude": 8.476987838745,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "An der Kommandantur 5/Lidl Westendstr/geg.Eing/Sicht Rofu",
+        "notAllowed": [],
+        "price": 10.29,
+        "type": "GF"
+    },
+    "baa3df79-1393-055e-08d8-37dccd62ebe2": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 17496,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5510783762,
+            "longitude": 8.4680870012,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Alte Str. neb.  1-3 (1/2)",
+        "notAllowed": [],
+        "price": 12.6,
+        "type": "GF"
+    },
+    "bc9fe078-db08-52f2-7b54-36c269895ee2": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                false,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 53376,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.5689387249,
+            "longitude": 8.5047617714,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Philipsstr. 2  geg. Kreisel Gabelsbergerstr. (L 3285) schr.",
+        "notAllowed": [
+            "Kommunikationstechnik"
+        ],
+        "price": 46.1,
+        "type": "GF"
+    },
+    "bdf22974-4e0f-751e-225c-c27c3e6f6fcd": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                false,
+                34
+            ]
+        ],
+        "contacts": 104508,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.57438174,
+            "longitude": 8.491435392,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str  65 ew",
+        "notAllowed": [],
+        "price": 59.38,
+        "type": "GF"
+    },
+    "c0696265-db4c-8480-419d-325c17e04dd5": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 76176,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5524913192,
+            "longitude": 8.5109973497,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Bergstr./Friedenstr.",
+        "notAllowed": [
+            "Tabak"
+        ],
+        "price": 26.36,
+        "type": "GZ"
+    },
+    "c08cfa2f-20ce-dfca-40bd-1241a644c0d2": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 20616,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.5657429426,
+            "longitude": 8.5035421285,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Bf, Bstg., Gl. 7D",
+        "notAllowed": [
+            "Parteienwerbung",
+            "Touristik"
+        ],
+        "price": 17.22,
+        "type": "GF"
+    },
+    "c10b1870-8503-3325-a882-b34937f2c85b": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 43260,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.574454131,
+            "longitude": 8.491653123,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str 100 (2/2)",
+        "notAllowed": [],
+        "price": 24.68,
+        "type": "GF"
+    },
+    "c2f0a8ca-a1b3-f11e-0f87-69f18ff1dbdb": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 92844,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.551057351,
+            "longitude": 8.4908606841,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Ernst-Leitz-Str.  71",
+        "notAllowed": [],
+        "price": 30.24,
+        "type": "GZ"
+    },
+    "c4511fcf-7fbe-8069-c746-fcf44162b22e": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 93108,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.550208823,
+            "longitude": 8.473839846,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Westendstr. 2-4 /Rewe/geg. Eingang/lks (quer zur Str)",
+        "notAllowed": [],
+        "price": 43.26,
+        "type": "GF"
+    },
+    "c5d20ef0-3952-69a3-4785-1d2f7d180448": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 16800,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5690077223,
+            "longitude": 8.5023286914,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Röchlingstr.  25",
+        "notAllowed": [],
+        "price": 13.34,
+        "type": "GZ"
+    },
+    "c5e750d1-d08a-2b09-0615-7961efd2ed1d": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 25104,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5686785097,
+            "longitude": 8.5026924312,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Niedergirmeser Weg 26/Aksa-Markt/rts neb. Eingang (2/2)",
+        "notAllowed": [
+            "Alkohol",
+            "Sexismus"
+        ],
+        "price": 14.6,
+        "type": "GF"
+    },
+    "c64325fc-aaed-2d2b-9b37-101e08fa5307": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 41352,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5545886979,
+            "longitude": 8.5134018213,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Philosophenweg/Brückenborn",
+        "notAllowed": [],
+        "price": 19.11,
+        "type": "GZ"
+    },
+    "c7e9f19a-1742-04e2-70c1-e6aebbbcf338": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 8316,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.56117307,
+            "longitude": 8.4828862,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Am Trauar 26 / Einf. Si. Eing.",
+        "notAllowed": [
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 19.64,
+        "type": "GF"
+    },
+    "c9ea8f9f-6988-cab6-9a62-c635c2e1ec38": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 53988,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5595577655,
+            "longitude": 8.4883077443,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Altenberger Str. geg.  29/We.re.",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 27.41,
+        "type": "GF"
+    },
+    "cafb4ea2-7931-9afe-d634-69ce5689288d": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 126600,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5586469964,
+            "longitude": 8.4978691489,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Karl-Kellner-Ring  27/Sophienstr.",
+        "notAllowed": [],
+        "price": 34.86,
+        "type": "GZ"
+    },
+    "cc09fde1-88c9-f275-11ec-18ec3213699b": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 4560,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5478134737,
+            "longitude": 8.4765677154,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Westendstr. 3/bei dm-Markt (Zufahrt Lidl) (2/2)",
+        "notAllowed": [],
+        "price": 10.29,
+        "type": "GF"
+    },
+    "d0d19185-db6a-2a4a-9793-8fad5fa1e19b": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 49332,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5706509759,
+            "longitude": 8.5076135962,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Dammstr./Zelterstr. quer",
+        "notAllowed": [],
+        "price": 22.68,
+        "type": "GF"
+    },
+    "d1862d4c-f513-e07c-c746-afcfa47b88a3": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 24816,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5669809356,
+            "longitude": 8.5010430403,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Niedergirmeser Weg   3/Carolinenweg li. (1/2)",
+        "notAllowed": [],
+        "price": 16.49,
+        "type": "GF"
+    },
+    "d43e1749-57ea-d657-7ea1-e88d29b4694a": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 86376,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5694310746,
+            "longitude": 8.5048497654,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Gabelsberger Str/Philipsstr gg",
+        "notAllowed": [
+            "Bau-Märkte und Hobbygeschäfte"
+        ],
+        "price": 44.94,
+        "type": "GF"
+    },
+    "d517bb3a-a27e-0067-16de-73286b8b2fac": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 91452,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5501332178,
+            "longitude": 8.4829996263,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Braunfelser Str. geg.  39",
+        "notAllowed": [],
+        "price": 30.24,
+        "type": "GZ"
+    },
+    "d579ec0e-d3c4-1c02-76a0-5231e7dabae7": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                false,
+                31
+            ],
+            [
+                false,
+                32
+            ],
+            [
+                false,
+                33
+            ],
+            [
+                false,
+                34
+            ]
+        ],
+        "contacts": 106932,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.57120395,
+            "longitude": 8.49685429,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str. 52a (B 277)",
+        "notAllowed": [],
+        "price": 58.8,
+        "type": "GF"
+    },
+    "da21bead-49c6-c5c3-e64e-87251e19d459": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 113904,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5571222,
+            "longitude": 8.49681934,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Karl-Kellner-Ring 15a",
+        "notAllowed": [],
+        "price": 52.71,
+        "type": "GF"
+    },
+    "dcaafd42-4bed-4e3d-4cb0-4ef5c6bf2291": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 21156,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5687107719,
+            "longitude": 8.5027194209,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Niedergirmeser Weg 26/Aksa-Markt/rts neb. Eingang (1/2)",
+        "notAllowed": [
+            "Alkohol",
+            "Sexismus"
+        ],
+        "price": 13.55,
+        "type": "GF"
+    },
+    "ded215e7-eb2c-bbf9-ec22-2fa0a1500028": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 20616,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.5657429426,
+            "longitude": 8.5035421285,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Bf, Bstg., Gl. 6D",
+        "notAllowed": [
+            "Parteienwerbung",
+            "Touristik"
+        ],
+        "price": 17.22,
+        "type": "GF"
+    },
+    "e09565f1-a4ab-dfca-c87b-819dc31fb653": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 34680,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.5483450417,
+            "longitude": 8.5032148006,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Nauborner Str. 54 (L 3053)  - quer",
+        "notAllowed": [],
+        "price": 29.3,
+        "type": "GF"
+    },
+    "e7faf88e-25b8-ab7c-d70d-570b244495f4": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 39012,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5640582986,
+            "longitude": 8.5109189339,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Garbenheimer Str. Nh.  15 sew.",
+        "notAllowed": [],
+        "price": 20.06,
+        "type": "GF"
+    },
+    "e889cfc5-0610-78e2-26b6-15426c019bae": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 4764,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.558734754229,
+            "longitude": 8.499247133732,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Karl-Kellner-Ring 34 /Netto+Woolworth/PH/Zuf. Deck 1 (quer)",
+        "notAllowed": [],
+        "price": 19.64,
+        "type": "GF"
+    },
+    "ea30884b-6938-7bef-9ff7-f119949ecf0e": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                false,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 74064,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.5484668778,
+            "longitude": 8.5033214724,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Nauborner Str. 45 (L 3053)  quer",
+        "notAllowed": [
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 42.53,
+        "type": "GF"
+    },
+    "eb0646d8-3725-58ac-c097-9fafa4f25742": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 16944,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5625505101,
+            "longitude": 8.4987108479,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Herder Str   7 re/Bannstr 32 gg",
+        "notAllowed": [],
+        "price": 14.75,
+        "type": "GF"
+    },
+    "eb22b5b5-e256-7643-cfd3-2a672c3f5a12": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 116340,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.573108781,
+            "longitude": 8.493496611,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str. 80",
+        "notAllowed": [],
+        "price": 56.7,
+        "type": "GF"
+    },
+    "eb6723f9-7e8d-00b9-53a2-78ad737d6900": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 43812,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.553344182,
+            "longitude": 8.4972213938,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Wetzbachstr. geg.   3 (1/2)",
+        "notAllowed": [
+            "Tabak"
+        ],
+        "price": 20.79,
+        "type": "GF"
+    },
+    "ec4eabe4-65ff-c5fd-49d4-f50b618acd1f": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                false,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 46584,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.563645303,
+            "longitude": 8.510009043,
+            "postalCode": "35582",
+            "town": "Wetzlar"
+        },
+        "name": "Garbenheimer Str/neb. Nr. 20/WE lks (City-Star)",
+        "notAllowed": [],
+        "price": 33.81,
+        "type": "GF"
+    },
+    "ed495100-da9b-2bad-fc16-12bc4f7ddf1c": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 68016,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5452133902,
+            "longitude": 8.5037274286,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Nauborner Str.  89",
+        "notAllowed": [
+            "Tabak"
+        ],
+        "price": 23.84,
+        "type": "GZ"
+    },
+    "eff9f28b-2ba1-b0c4-192a-92ee5dded51e": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 22992,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5683093567,
+            "longitude": 8.5050093569,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Philipsstr. 2 li.",
+        "notAllowed": [
+            "Energieversorgungsbetriebe",
+            "Öffentliche und private Dienstleistungen",
+            "Parteienwerbung"
+        ],
+        "price": 13.86,
+        "type": "GF"
+    },
+    "f575e2a7-228f-177c-874d-883b7445dab7": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 115524,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.572259,
+            "longitude": 8.494644,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str. 41",
+        "notAllowed": [
+            "Alkohol",
+            "Körperschaften",
+            "Parteienwerbung",
+            "Sexismus"
+        ],
+        "price": 66.99,
+        "type": "GF"
+    },
+    "f64b2d84-994d-0933-da3a-05c40aa029e9": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 4296,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5716605189,
+            "longitude": 8.5012834663,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Pestalozzistr.  10",
+        "notAllowed": [],
+        "price": 13.86,
+        "type": "GZ"
+    },
+    "f6b2787b-87b8-e693-1049-0e7841f8164d": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 6960,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5617063866,
+            "longitude": 8.479536073,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Österreicher Str.  26",
+        "notAllowed": [],
+        "price": 13.86,
+        "type": "GZ"
+    },
+    "f6e621cb-9be7-6009-cc56-d8b2d3245fd8": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 18972,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5512451983,
+            "longitude": 8.4721595049,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Siegmund-Hiepe-Str. 41",
+        "notAllowed": [],
+        "price": 12.29,
+        "type": "GF"
+    },
+    "f70745d2-e837-8c61-b7a0-fbddb82510b9": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 8196,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.549563,
+            "longitude": 8.473163,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Westendstr. 2-4 /Rewe/lks vom Eingang (lks)",
+        "notAllowed": [],
+        "price": 23.63,
+        "type": "GF"
+    },
+    "f783b5de-dd80-a3eb-b63e-117da812c3be": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 80472,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.570401354,
+            "longitude": 8.497670991,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str. 21",
+        "notAllowed": [],
+        "price": 41.58,
+        "type": "GF"
+    },
+    "f8d29d64-572c-9cfb-510b-efbdb791755f": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 99204,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.573403183,
+            "longitude": 8.492423985,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Hermannsteiner Str  57 ew",
+        "notAllowed": [
+            "Alkohol"
+        ],
+        "price": 63.05,
+        "type": "GF"
+    },
+    "f973ad22-f5e3-86b9-50f7-e16cda1032f4": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 85488,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.550302146,
+            "longitude": 8.470974202,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Braunfelser Str 142 Giebel",
+        "notAllowed": [],
+        "price": 45.2,
+        "type": "GF"
+    },
+    "f9ef45d1-0d8e-76c0-a15a-e609e3995083": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 34092,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.55000347,
+            "longitude": 8.473822407,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Westendstr. 2-4 /Rewe/geg. Eingang/mte (2/2)",
+        "notAllowed": [],
+        "price": 23.63,
+        "type": "GF"
+    },
+    "fa789836-7af1-4856-2ebd-45c14d44a74f": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 20616,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 50.5656349686,
+            "longitude": 8.5041676917,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Bf, Bstg., Gl. 4B",
+        "notAllowed": [
+            "Parteienwerbung",
+            "Touristik"
+        ],
+        "price": 17.22,
+        "type": "GF"
+    },
+    "fb615411-75be-65ce-ff7e-965710a3ff01": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 83004,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5591038319,
+            "longitude": 8.4914202828,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Altenberger Str./Brücke",
+        "notAllowed": [
+            "Tabak"
+        ],
+        "price": 26.36,
+        "type": "GZ"
+    },
+    "fbcbd053-8bb0-84a3-41c9-f1088ff0a829": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 45612,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5533436413,
+            "longitude": 8.4972817509,
+            "postalCode": "35578",
+            "town": "Wetzlar"
+        },
+        "name": "Wetzbachstr. geg.   3 (2/2)",
+        "notAllowed": [],
+        "price": 21.63,
+        "type": "GF"
+    },
+    "ff0b0ca5-8f8a-ab47-49d9-921b5c208190": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 27432,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 50.5618366229,
+            "longitude": 8.4828623571,
+            "postalCode": "35576",
+            "town": "Wetzlar"
+        },
+        "name": "Am Trauar  70/Hohe Str. re. (2/2)",
+        "notAllowed": [],
+        "price": 17.85,
+        "type": "GF"
+    }
+}
