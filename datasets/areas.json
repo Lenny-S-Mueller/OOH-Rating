@@ -22,5 +22,58 @@
         "neLng": 8.515,
         "swLat": 50.54,
         "swLng": 8.465
+    },
+    "bayreuth": {
+        "neLat": 50.00,
+        "neLng": 11.65,
+        "swLat": 49.91,
+        "swLng": 11.53
+    },
+
+    "bamberg": {
+        "neLat": 49.94,
+        "neLng": 10.97,
+        "swLat": 49.83,
+        "swLng": 10.82
+    },
+
+    "jena": {
+        "neLat": 51.00,
+        "neLng": 11.68,
+        "swLat": 50.86,
+        "swLng": 11.50
+    },
+
+    "goettingen": {
+        "neLat": 51.60,
+        "neLng": 10.00,
+        "swLat": 51.48,
+        "swLng": 9.82
+    },
+
+    "oldenburg": {
+        "neLat": 53.20,
+        "neLng": 8.30,
+        "swLat": 53.07,
+        "swLng": 8.12
+    },
+
+    "leipzig": {
+        "neLat": 51.45,
+        "neLng": 12.55,
+        "swLat": 51.25,
+        "swLng": 12.20
+    },
+    "noerdlingen": {
+        "neLat": 48.870,
+        "neLng": 10.520,
+        "swLat": 48.820,
+        "swLng": 10.470
+    },
+    "koeln": {
+        "neLat": 51.060,
+        "neLng": 7.100,
+        "swLat": 50.850,
+        "swLng": 6.800
     }
 }

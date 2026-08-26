@@ -1,0 +1,4084 @@
+{
+    "02ee2937-c6a9-b727-ab7c-b9705d338671": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 19200,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.856519928361,
+            "longitude": 10.508186817169,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Hofer Str. 11 /E-C+C Großmarkt/rts vom Eing-parallel zur Str (1/2)",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 20.16,
+        "type": "GF"
+    },
+    "091ef27e-6454-947f-d0d3-95b7458185c0": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                false,
+                31
+            ],
+            [
+                false,
+                32
+            ],
+            [
+                false,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 34619,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 48.85754,
+            "longitude": 10.51097,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Wemdinger Str/Höhe Norma/Sto. 2/WE lks",
+        "notAllowed": [],
+        "price": 30.03,
+        "type": "GF"
+    },
+    "0946f437-77fb-6711-9fe4-664888d5d9ec": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 6432,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8604080444,
+            "longitude": 10.5004429704,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Glashütterstr./An den Langwiesen",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 13.86,
+        "type": "GF"
+    },
+    "09bcf02a-50d4-253a-be39-3ce8976abe06": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 34008,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 48.845719054,
+            "longitude": 10.499091131,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Augsburger Str. 38  VS",
+        "notAllowed": [
+            "Alkohol",
+            "Körperschaften",
+            "Parteienwerbung",
+            "Sexismus",
+            "Tabak"
+        ],
+        "price": 38.54,
+        "type": "GF"
+    },
+    "10c5e3dd-0b52-36a5-b1b7-d08fdf81a0d1": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 58236,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.855351649472,
+            "longitude": 10.494370758533,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Lerchenstr/Sto. 3 (quer) -Sicht Nürnberger Str",
+        "notAllowed": [],
+        "price": 33.81,
+        "type": "GF"
+    },
+    "119350b4-1680-ac25-2549-ded1d06be101": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 7872,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8568355808,
+            "longitude": 10.4812656335,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Raiffeisenstr. 4 Kaufland Ausf.",
+        "notAllowed": [
+            "Bau-Märkte und Hobbygeschäfte",
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 23.84,
+        "type": "GF"
+    },
+    "12b48151-a220-78a9-8708-6f9bd77e118a": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 37896,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.851790234,
+            "longitude": 10.506051511,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Kerschensteiner Str. geg.  23",
+        "notAllowed": [],
+        "price": 19.64,
+        "type": "GZ"
+    },
+    "15a6adbd-f622-c42b-ac53-7f0827bce525": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 52128,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8513511298,
+            "longitude": 10.4963327521,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Bürgerm.-Reiger-Str. 4  RS quer",
+        "notAllowed": [
+            "Kommunikationstechnik"
+        ],
+        "price": 41.48,
+        "type": "GF"
+    },
+    "1ba2f490-4f7d-d590-0121-4535ecc90312": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 40560,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8558247265,
+            "longitude": 10.4944590591,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Nürnberger Str. 14 B25/Lerchenstr.",
+        "notAllowed": [],
+        "price": 22.26,
+        "type": "GF"
+    },
+    "1daba12f-54c5-5dda-efbb-414e960dc127": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 34860,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.849113888,
+            "longitude": 10.4966523092,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Adamstr./Bürgermeister-Reiger-Str. (Bahnhofvorpl.)",
+        "notAllowed": [
+            "Tabak"
+        ],
+        "price": 19.64,
+        "type": "GZ"
+    },
+    "226fcf95-c5dd-4365-4f48-f94c5bb5fab7": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 8844,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.857191066,
+            "longitude": 10.4818671543,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Raiffeisenstr. 4 Kaufland Einf.",
+        "notAllowed": [
+            "Bau-Märkte und Hobbygeschäfte",
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 23.84,
+        "type": "GF"
+    },
+    "2445ae9b-4f80-9870-5707-3c7f54f1804a": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 6936,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8469909027,
+            "longitude": 10.4829418027,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Bößeneckerstr. 4 Cap Markt",
+        "notAllowed": [],
+        "price": 19.9,
+        "type": "GF"
+    },
+    "26595e10-edc5-1272-0020-b1cd2fba62e8": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 21228,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.853358562,
+            "longitude": 10.496188667,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Lerchenstr. geg. Deininger Tor (B25)/Wemdinger Str (1/2)",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 14.18,
+        "type": "GF"
+    },
+    "27dbc50b-53b4-b276-66f1-c0da5f39868e": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 22380,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8533477974,
+            "longitude": 10.4962052219,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Lerchenstr. geg. Deininger Tor (B25)/Wemdinger Str (2/2)",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 14.18,
+        "type": "GF"
+    },
+    "2f3afaba-6a44-1475-0bec-e850fa04e5c2": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 54456,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 48.8469770123,
+            "longitude": 10.4959594815,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Augsburger Str.  18/We.li. CS",
+        "notAllowed": [],
+        "price": 48.09,
+        "type": "GF"
+    },
+    "3097fb6f-2ff9-e712-72cf-48a3a650a6c1": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 3108,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8444456267,
+            "longitude": 10.4972327181,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Schäufelinstr./Schule",
+        "notAllowed": [
+            "Tabak"
+        ],
+        "price": 19.64,
+        "type": "GZ"
+    },
+    "34668eee-8e98-8092-692a-1628a543ea13": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 7872,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8571461953,
+            "longitude": 10.4793903341,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Raiffeisenstr. 4 Kaufland Einf.",
+        "notAllowed": [
+            "Bau-Märkte und Hobbygeschäfte",
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 23.84,
+        "type": "GF"
+    },
+    "3ace5791-fbaf-8bb0-7825-62bdb5a9e5f2": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                false,
+                32
+            ],
+            [
+                false,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 16692,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8618763063,
+            "longitude": 10.5014812644,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "An den Langenwiesen 1 /E-center/neb. Eingang (Sicht Eing)",
+        "notAllowed": [],
+        "price": 23.63,
+        "type": "GF"
+    },
+    "42da8f61-9cc7-c94a-74b0-6e65ef6cfda2": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 42552,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.856856,
+            "longitude": 10.507116,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Hofer Str. 9/neb. Edeka/WE lks (City-Star)",
+        "notAllowed": [],
+        "price": 35.28,
+        "type": "GF"
+    },
+    "455ceeb5-3d94-dc40-af67-b1bab55ec0f6": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 1908,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.854894027,
+            "longitude": 10.482750712,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Würzburger Str  14 re",
+        "notAllowed": [],
+        "price": 11.29,
+        "type": "GF"
+    },
+    "45959f34-4755-1c04-6ea6-19ba053b23da": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 7872,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.857191066,
+            "longitude": 10.4818671543,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Raiffeisenstr. 4 Kaufland Eing.",
+        "notAllowed": [
+            "Bau-Märkte und Hobbygeschäfte",
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 23.84,
+        "type": "GF"
+    },
+    "49021649-12a4-5b5e-6f25-83e1a6d367e7": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 9108,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8473790066,
+            "longitude": 10.4981798816,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Adamstr. 6  / Sto. 1 li. Si. Eing. Edeka",
+        "notAllowed": [
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 23.52,
+        "type": "GF"
+    },
+    "49b2272c-2e28-902b-2fad-36a1e8a70413": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 1512,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8488462455,
+            "longitude": 10.4835512922,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Berger Str./Berger Tor",
+        "notAllowed": [
+            "Alkohol"
+        ],
+        "price": 12.81,
+        "type": "GF"
+    },
+    "4b25bc7b-ebe3-b103-efb1-4535ae4aeb9a": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 3264,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.844191623893,
+            "longitude": 10.505914986134,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Augsburger Str. 63/Zufahrt Lidl (nh. Einfahrt)",
+        "notAllowed": [],
+        "price": 11.97,
+        "type": "GF"
+    },
+    "4c60fb78-2951-422f-0d9c-81076d53b180": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 18972,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.856549929121,
+            "longitude": 10.508253872395,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Hofer Str. 11 /E-C+C Großmarkt/rts vom Eing-parallel zur Str (2/2)",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 20.16,
+        "type": "GF"
+    },
+    "50b579ed-7128-b229-d56a-35ba1d3147f0": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                false,
+                31
+            ],
+            [
+                false,
+                32
+            ],
+            [
+                false,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 32181,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 48.85754,
+            "longitude": 10.51097,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Wemdinger Str/Höhe Norma/Sto. 2/WE rts",
+        "notAllowed": [],
+        "price": 28.35,
+        "type": "GF"
+    },
+    "52e14797-e637-133e-6a05-144d6a0ed67a": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 9096,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.856834524,
+            "longitude": 10.481255546,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Raiffeisenstr. 4 Kaufland Einf.",
+        "notAllowed": [
+            "Bau-Märkte und Hobbygeschäfte",
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 23.84,
+        "type": "GF"
+    },
+    "551b8e9c-44ed-e45b-de94-7d07059c8f29": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 2904,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.85586812,
+            "longitude": 10.500287145,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Reutheweg geg.  18",
+        "notAllowed": [],
+        "price": 12.81,
+        "type": "GF"
+    },
+    "554e0e60-8b22-7c90-725a-8e14359de2e6": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 77232,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 48.8534247215,
+            "longitude": 10.4996183069,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Wemdinger Str. 8  RS",
+        "notAllowed": [],
+        "price": 53.03,
+        "type": "GF"
+    },
+    "5b9b4f53-1493-4116-8870-ac5e042c9067": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 10020,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.856394008,
+            "longitude": 10.480685818,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Raiffeisenstr. 4 Kaufland Einf.",
+        "notAllowed": [
+            "Bau-Märkte und Hobbygeschäfte",
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 23.84,
+        "type": "GF"
+    },
+    "639696d8-e221-9ce6-35a8-6f4efd2617f3": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 9108,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.847364886,
+            "longitude": 10.4982067037,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Adamstr. 6  / Sto. 1 re. Si. Einf.",
+        "notAllowed": [
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 23.52,
+        "type": "GF"
+    },
+    "63aa8897-96c4-06d6-3fd9-b4fde0c1ea0d": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 30228,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.856479339068,
+            "longitude": 10.507521629333,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Hofer Str. 11 /E-C+C Großmarkt/Einfahrt (Sicht Str)",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 20.69,
+        "type": "GF"
+    },
+    "673455f0-69d1-24a7-4828-840b1d0f4e4b": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 37848,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8482372835,
+            "longitude": 10.4974942136,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Adamstr. geg.  11/Joseph-Haas-Str.  11",
+        "notAllowed": [],
+        "price": 19.64,
+        "type": "GZ"
+    },
+    "73624b56-59f3-b650-35ad-761925ec41d1": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 9108,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.847539628,
+            "longitude": 10.498429327,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Adamstr. 6  / Sto. 2 li. Si. Eing. Edeka",
+        "notAllowed": [
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 23.52,
+        "type": "GF"
+    },
+    "764b5ac0-b8fe-d558-611e-1f01142e79b5": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 41256,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 48.8630689803,
+            "longitude": 10.5075867449,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Nürnberger Str. 60/B 466/WE rts (City-Star)",
+        "notAllowed": [],
+        "price": 38.43,
+        "type": "GF"
+    },
+    "7bfce36d-1648-b5d1-bc8d-9bc4445b5087": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 7764,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8596117501,
+            "longitude": 10.5110391806,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Hofer Str./Wemdinger Str.",
+        "notAllowed": [],
+        "price": 19.64,
+        "type": "GZ"
+    },
+    "7cc350f0-6e6d-3da2-bc6e-d2b556eb607a": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 7872,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8565515029,
+            "longitude": 10.4801829385,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Raiffeisenstr. 4 Kaufland Eing.",
+        "notAllowed": [
+            "Bau-Märkte und Hobbygeschäfte",
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 23.84,
+        "type": "GF"
+    },
+    "828c1318-a0c4-bd40-af66-a3d8f0b2a41b": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 20772,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.861937421192,
+            "longitude": 10.502015054226,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "An den Langenwiesen 1 /E-center/Einfahrt (lks)",
+        "notAllowed": [],
+        "price": 23.63,
+        "type": "GF"
+    },
+    "863eb32a-4884-668b-16b8-5eaa651d61a7": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                false,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                false,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 16692,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8618763063,
+            "longitude": 10.5014812644,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "An den Langenwiesen 1 /E-center/neb. Eingang (Sicht Einf)",
+        "notAllowed": [],
+        "price": 23.63,
+        "type": "GF"
+    },
+    "87a2906e-14d5-0135-a394-b04fad0fe32b": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 1500,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.855559748,
+            "longitude": 10.482992817,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "An der Kaiserwiese/vor Ufg./Nordseite",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 12.81,
+        "type": "GF"
+    },
+    "8f0bdf20-2887-2249-7146-ec124ac2e405": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 45228,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 48.845719054,
+            "longitude": 10.499091131,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Augsburger Str. 38  RS",
+        "notAllowed": [
+            "Alkohol",
+            "Körperschaften",
+            "Parteienwerbung",
+            "Sexismus",
+            "Tabak"
+        ],
+        "price": 42.32,
+        "type": "GF"
+    },
+    "9404024d-b733-f0af-c0a1-59c9cfff28e0": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 18960,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.861725,
+            "longitude": 10.501796,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "An den Langenwiesen 1 /E-center/Einfahrt (rts)",
+        "notAllowed": [],
+        "price": 23.63,
+        "type": "GF"
+    },
+    "942869e7-e7a0-9104-e8f6-655a3bed0e63": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 32112,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8541330881,
+            "longitude": 10.5049396549,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Kerschensteiner Str./Steigweg",
+        "notAllowed": [],
+        "price": 19.64,
+        "type": "GZ"
+    },
+    "96fde854-19d7-b312-806f-c5899c1ffeee": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                false,
+                33
+            ],
+            [
+                false,
+                34
+            ]
+        ],
+        "contacts": 9996,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8504431001,
+            "longitude": 10.4981630254,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Bürgermeister-Reiger-Str. 5",
+        "notAllowed": [
+            "Parteienwerbung",
+            "Touristik"
+        ],
+        "price": 14.6,
+        "type": "GF"
+    },
+    "9859e8bb-d34b-f7da-f7f3-26ae01780615": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 7872,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8571965485,
+            "longitude": 10.4790668066,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Raiffeisenstr. 4 Kaufland Einf.",
+        "notAllowed": [
+            "Bau-Märkte und Hobbygeschäfte",
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 23.84,
+        "type": "GF"
+    },
+    "99c79505-a0ee-5c49-b232-18fbab2e8309": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 30888,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.856856,
+            "longitude": 10.507116,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Hofer Str. 9/neb. Edeka/WE rts (City-Star)",
+        "notAllowed": [],
+        "price": 30.24,
+        "type": "GF"
+    },
+    "9ac09468-9f03-8558-c0a2-652290854a57": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 36336,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8411324746,
+            "longitude": 10.497032863,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Oskar-Mayer-Str. geg. Gerhart-Hauptmann-Str.",
+        "notAllowed": [
+            "Tabak"
+        ],
+        "price": 19.64,
+        "type": "GZ"
+    },
+    "9d59265a-4ad2-fd92-66c8-09e78dbd5c42": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 43908,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8464,
+            "longitude": 10.4892,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Herlinstr./Eselerstr.",
+        "notAllowed": [],
+        "price": 19.64,
+        "type": "GZ"
+    },
+    "a1ca3131-e4e4-011d-b80d-e932a23e5078": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 29628,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8514525801,
+            "longitude": 10.4966009994,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Bürgermeister-Reiger-Str. geg.   4",
+        "notAllowed": [],
+        "price": 17.12,
+        "type": "GF"
+    },
+    "a6a30d74-0b7c-27fe-126a-474d00adb985": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 7872,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.856395807,
+            "longitude": 10.4806880076,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Raiffeisenstr. 4 Kaufland Ausf.",
+        "notAllowed": [
+            "Bau-Märkte und Hobbygeschäfte",
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 23.84,
+        "type": "GF"
+    },
+    "a78a2e7f-3cf3-6042-eae5-44f36b9f82ca": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                false,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 39084,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.846860601,
+            "longitude": 10.496693245,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Augsburger Str  23/Adamstr nh",
+        "notAllowed": [],
+        "price": 25.04,
+        "type": "GF"
+    },
+    "a8f5ffe8-db6b-a582-bbbb-bf2e913cc920": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                false,
+                33
+            ],
+            [
+                false,
+                34
+            ]
+        ],
+        "contacts": 54024,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8513511298,
+            "longitude": 10.4963327521,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Bürgerm.-Reiger-Str. 4  VS quer",
+        "notAllowed": [
+            "Kommunikationstechnik"
+        ],
+        "price": 42.11,
+        "type": "GF"
+    },
+    "aa06f11e-5e24-379a-2d76-2fec10ab82d0": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 72792,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 48.8534247215,
+            "longitude": 10.4996183069,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Wemdinger Str. 8  VS",
+        "notAllowed": [],
+        "price": 51.56,
+        "type": "GF"
+    },
+    "ad24b36a-9954-c7d2-dfcb-8dad7e355947": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 7872,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8564339941,
+            "longitude": 10.4803581856,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Raiffeisenstr. 4 Kaufland Einf.",
+        "notAllowed": [
+            "Bau-Märkte und Hobbygeschäfte",
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 23.84,
+        "type": "GF"
+    },
+    "b9e96c11-ca03-c158-089a-705166105a42": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                false,
+                31
+            ],
+            [
+                false,
+                32
+            ],
+            [
+                false,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 34578,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 48.85733,
+            "longitude": 10.51041,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Wemdinger Str/Höhe Norma/Sto. 1/WE lks",
+        "notAllowed": [],
+        "price": 30.03,
+        "type": "GF"
+    },
+    "ba8a02c1-7a3e-57ed-19c4-f60a91fb070d": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 25092,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8540723553,
+            "longitude": 10.4846110761,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Würzburger Str./Kornlachbrücke",
+        "notAllowed": [],
+        "price": 19.64,
+        "type": "GZ"
+    },
+    "bc32ea4c-88b9-ef05-3faa-66e4ff2fc3c9": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                false,
+                28
+            ],
+            [
+                false,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                false,
+                31
+            ],
+            [
+                false,
+                32
+            ],
+            [
+                false,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 32048,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 48.85733,
+            "longitude": 10.51041,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Wemdinger Str/Höhe Norma/Sto. 1/WE rts",
+        "notAllowed": [],
+        "price": 28.35,
+        "type": "GF"
+    },
+    "bc96cb61-dcbe-5e59-7e93-b069926b6c6a": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 1140,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.855013097,
+            "longitude": 10.482681128,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Würzburger Str  14 li",
+        "notAllowed": [],
+        "price": 11.29,
+        "type": "GF"
+    },
+    "c2a44cd0-cb29-3234-63bc-4f9ce7e0ff03": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 11520,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.85659,
+            "longitude": 10.507579,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Hofer Str. 11 /E-C+C Großmarkt/Einfahrt (Sicht Markt)",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 20.16,
+        "type": "GF"
+    },
+    "c674b708-47e6-a337-6718-02631a4cbc52": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 5928,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8549819829,
+            "longitude": 10.4984008362,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Reutheweg Nh. Wemdinger Str.",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 13.86,
+        "type": "GF"
+    },
+    "ca0feb3d-71ed-ddb7-571a-53c24a722264": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 57720,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.848068403,
+            "longitude": 10.4938434544,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Augsburger Str./Bürgermeister-Reiger-Str.",
+        "notAllowed": [],
+        "price": 21.74,
+        "type": "GZ"
+    },
+    "cc087add-a600-8202-b8b2-99a069783168": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 29568,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.855351649472,
+            "longitude": 10.494416356087,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Lerchenstr/Sto. 2 (parallel) -Ecke Nürnberger Str",
+        "notAllowed": [],
+        "price": 20.69,
+        "type": "GF"
+    },
+    "ce68cef7-dd95-9d66-689d-411a6beeeaa5": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 9108,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8475237424,
+            "longitude": 10.4984588313,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Adamstr. 6  / Sto. 2 re. Si. Einf.",
+        "notAllowed": [
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 23.52,
+        "type": "GF"
+    },
+    "cee54fa7-e0ed-73b4-6250-b2d2349ad08a": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 7872,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.857112289,
+            "longitude": 10.4789815159,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Raiffeisenstr. 4 Kaufland Einf.",
+        "notAllowed": [
+            "Bau-Märkte und Hobbygeschäfte",
+            "Körperschaften",
+            "Parteienwerbung"
+        ],
+        "price": 23.84,
+        "type": "GF"
+    },
+    "d382328a-ae12-40b8-7737-2ab3be6a70f9": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 19620,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8447573782,
+            "longitude": 10.5013590123,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Augsburger Str./Gustav-Freytag-Str.",
+        "notAllowed": [],
+        "price": 17.96,
+        "type": "GF"
+    },
+    "df515ecd-b85b-8a4d-29ac-4901a36f73db": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 10020,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8554142988,
+            "longitude": 10.4931972921,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Bleichgraben/Nürnberger Str.",
+        "notAllowed": [],
+        "price": 19.64,
+        "type": "GZ"
+    },
+    "df6afc4f-e0d4-3396-f36f-fbd39178db06": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 45804,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8463578587,
+            "longitude": 10.4980470076,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Augsburger Str./Adamstr.",
+        "notAllowed": [],
+        "price": 19.64,
+        "type": "GZ"
+    },
+    "e4a0c3dd-d602-ea74-2e35-b055cf0946db": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 39312,
+        "lighting": "B",
+        "location": {
+            "district": "",
+            "latitude": 48.8469770123,
+            "longitude": 10.4959594815,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Augsburger Str.  18/We.re. CS",
+        "notAllowed": [],
+        "price": 43.47,
+        "type": "GF"
+    },
+    "ec5b04bc-d3a9-8664-dde7-0c764f5cfe27": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 69504,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8558326891,
+            "longitude": 10.5066076809,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Wemdinger Str./Ahornweg",
+        "notAllowed": [],
+        "price": 21.74,
+        "type": "GZ"
+    },
+    "ecbf6ff0-44e2-be8d-9fdf-086d6c547280": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                false,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                false,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 61836,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8542343306,
+            "longitude": 10.5025145807,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Wemdinger Str.  20/Si. Str. quer Netto",
+        "notAllowed": [
+            "Alkohol",
+            "Parteienwerbung",
+            "Tabak"
+        ],
+        "price": 26.04,
+        "type": "GF"
+    },
+    "f39da498-83b7-8811-e6f9-3b0019c17906": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 49836,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.855162816337,
+            "longitude": 10.494663119316,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Lerchenstr/Sto. 1 (quer) -nh. Nürnberger Str",
+        "notAllowed": [],
+        "price": 30.45,
+        "type": "GF"
+    },
+    "f4a24541-e885-9c50-07bb-d44bf5639e26": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 2892,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.8554803761,
+            "longitude": 10.4830592998,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "An der Kaiserwiese/vor Ufg./Südseite li.",
+        "notAllowed": [
+            "Parteienwerbung"
+        ],
+        "price": 14.91,
+        "type": "GF"
+    },
+    "fd39cd55-5f9d-7584-be8e-89487eac40e2": {
+        "available": [
+            [
+                false,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 64872,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.853421817,
+            "longitude": 10.499616272,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Wemdinger Str   8a aw (St 2213)/Reutheweg gg",
+        "notAllowed": [],
+        "price": 37.07,
+        "type": "GF"
+    },
+    "ff08f653-8faf-02f2-38a6-715d6e825182": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 2556,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.84388271544,
+            "longitude": 10.50682425499,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Augsburger Str. 65/Lidl",
+        "notAllowed": [],
+        "price": 11.97,
+        "type": "GF"
+    },
+    "ff346dcd-e06a-1e4a-5c94-54284a18879e": {
+        "available": [
+            [
+                true,
+                26
+            ],
+            [
+                true,
+                27
+            ],
+            [
+                true,
+                28
+            ],
+            [
+                true,
+                29
+            ],
+            [
+                true,
+                30
+            ],
+            [
+                true,
+                31
+            ],
+            [
+                true,
+                32
+            ],
+            [
+                true,
+                33
+            ],
+            [
+                true,
+                34
+            ]
+        ],
+        "contacts": 69084,
+        "lighting": "U",
+        "location": {
+            "district": "",
+            "latitude": 48.853421817,
+            "longitude": 10.499616272,
+            "postalCode": "86720",
+            "town": "Nördlingen"
+        },
+        "name": "Wemdinger Str   8a ew (St 2213)/Reutheweg gg",
+        "notAllowed": [],
+        "price": 40.11,
+        "type": "GF"
+    }
+}

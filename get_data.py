@@ -10,9 +10,42 @@ from tqdm import tqdm
 import pandas as pd
 import geopandas as gp
 
+def find_mask(master_df, new_df):
+    """
+    Find all newly booked entries in the new dataframe that are not yet updated
+    to the master-dataframe
+    master_df : DataFrame -> master-dataframe
+    new_df : DataFrame -> new dataframe
+    """
+
+    master_df["key"] = (
+    master_df["id"].astype(str) + "_" +
+    master_df["decade"].astype(str)
+    )
+
+    new_df["key"] = (
+        new_df["id"].astype(str) + "_" +
+        new_df["decade"].astype(str)
+    )
+
+    new_keys = new_df.loc[
+        new_df["booked"] == 1,
+        "key"
+    ]
+
+    new_keys = set(new_keys)
+
+    mask = master_df["key"].isin(new_keys)
+
+    mask_new = mask & (master_df["booked"] == 0)
+
+    master_df.drop(columns="key", inplace=True)
+    new_df.drop(columns="key", inplace=True)
+
+    return mask_new
+
 
 def add_region(neLat, neLng, swLat, swLng, name : str, replace = False):
-
     """
     Add a region to the list of areas stored in 'datasets/areas.json'
     neLat : float -> northern latitude
@@ -56,12 +89,12 @@ def add_region(neLat, neLng, swLat, swLng, name : str, replace = False):
                 json.dump(areas, f, indent=4, sort_keys=True, ensure_ascii=False)
 
             return print("Replaced entry!")
-        
+
         elif overWrite == 'n':
 
             return print("Not replaced!")
 
-                
+
 
         else:
 
@@ -77,7 +110,7 @@ def add_region(neLat, neLng, swLat, swLng, name : str, replace = False):
             }
 
         with open("datasets/areas.json", 'w') as f:
-                
+
             json.dump(areas, f, indent=4, sort_keys=True, ensure_ascii=False)
 
         print(f"Added new region: {name}")
@@ -103,7 +136,7 @@ def load_area(name : str = 'None'):
 
         print(f"Coordinates found: {name.lower()}")
         print(coords)
-    
+
     except KeyError:
 
         print("Area is not in database, please try a different name or enter coordinates!")
@@ -164,25 +197,24 @@ def load_area(name : str = 'None'):
     with tqdm(total = len(key_list), leave=False) as pbar:
         while len(key_list) > 0:
             try:
-                
+
                 for elem in key_list:
-                
+
                     response = requests.get(f'{url}/{elem}', timeout = 1000)
                     response.raise_for_status()
                     x = response.json()['data']
-                    
+
                     avail = []
                     for i in x['availability']['decades']:
 
                         avail.append([i['available'], i['decadeNumber']])
-                    
+
                     ooh_ads[elem]['available'] = avail
                     key_list.remove(elem)
                     pbar.update(1)
             except:
                 None
 
-   
 
 
     print("Download successful! :)")
@@ -196,6 +228,57 @@ def load_area(name : str = 'None'):
     print(f"Data saved successfully to 'datasets/{filename}.json")
 
     return
+
+def update_master(filename: str):
+    """
+    Compare downloaded file for a specific area with the masterfile, that contains
+    all the information. New OOH-ads can be added, ads now booked are marked as
+    such and expired ads are also noted
+    filename : str -> file with new contents to be compared 
+    """
+
+    master_df = pd.read_parquet("datasets/master.parquet.gzip")
+    new_df = pd.read_parquet(f"datasets/{filename}.parquet.gzip")
+
+    date = filename.split('_')[1]
+    expired_ads = len(master_df.loc[
+            (master_df["termin"] < date) & (master_df['booked'] == 0),
+            "booked"
+        ])
+    print(f"{expired_ads} ads expired")
+
+    master_df.loc[
+        (master_df["termin"] < date) & (master_df['booked'] == 0),
+        "booked"
+    ] = 2
+
+    mask = find_mask(master_df, new_df)
+
+    print(f"{len(mask[mask == True])} newly booked places")
+
+    master_df.loc[mask, 'booked'] = 1
+    master_df.loc[mask, 'booked_at'] = date
+
+    master_ids = set(master_df["id"])
+    new_ids = set(new_df["id"])
+
+    sold_out_ids = master_ids - new_ids
+
+
+    mask = (
+        master_df["id"].isin(sold_out_ids) &
+        (master_df["booked"] == 0)
+    )
+
+    print(f"{len(mask[mask == True])} additional bookings!")
+
+    master_df.loc[mask, 'booked'] = 1
+    master_df.loc[mask, 'booked_at'] = date
+    master_df.last_checked = date
+
+
+    master_df.to_parquet("datasets/master.parquet.gzip", compression='gzip')
+
 
 
 def prepare_data(name : str, date : str):
@@ -268,7 +351,7 @@ def prepare_data(name : str, date : str):
         total.append(id_list)
 
     test_df = pd.DataFrame(np.array(total), columns = cols)
-    
+
     print("Reshape into NumPy-Arrays...")
 
     y = []
@@ -287,7 +370,7 @@ def prepare_data(name : str, date : str):
     ])
     y = np.array(y)
 
-    
+
     print(f"Save to 'datasets/prepared_data/{name}_{date}.npy'...")
 
     np.save(f"datasets/prepared_data/{name}_{date}.npy", np.column_stack((x_in, y, standort_id)))

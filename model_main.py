@@ -122,7 +122,7 @@ def init_model(model_type : str = 'classifier', loadfile : str = 'None'):
             print("Invalid model type. Choose between classifier or regressor.")
             return None
 
-def area_analysis( area : str, model_type : str = 'classifier'):
+def area_analysis(area : str, model_type : str = 'classifier'):
     """
     Full analysis of a specified area including, description of the dataset, 
     training a classificator on the dataset and testing.
@@ -231,3 +231,57 @@ def area_analysis( area : str, model_type : str = 'classifier'):
     print("Dumping model...")
     joblib.dump(model, f"models/model_{area}.pkl")
     print(f"Model saved to 'models/model_{area}.pkl'")
+
+def feature_analysis(area : str):
+    """
+    Train model for a specified area by only using subsets of the features
+    to identify how much important singular features may be
+    area : str -> Specify area to analyze from 'datasets
+    """
+    model = init_model(model_type='classifier')
+
+    if f"{area}.npy" in os.listdir("datasets/prepared_data"):
+        data = np.load(f"datasets/prepared_data/{area}.npy")
+    elif f"{area}.json" in os.listdir("datasets"):
+        print("Preprocessed data not found! But raw data was found")
+        preprocess = input("Do you want to prepare this data and then proceed? [y/n]")
+
+        if preprocess == 'y':
+            name, date = area.split('_')
+            prepare_data(name = name, date = date)
+            data = np.load(f"datasets/prepared_data/{area}.npy")
+
+        else:
+            return
+    else:
+        print("Analysis stopped!")
+        return
+
+    x_data, y_data, standort_id = _load_data(data)
+
+    gss = GroupShuffleSplit(
+                n_splits=1,
+                test_size=0.2,
+                random_state=42
+                )
+
+    train_idx, test_idx = next(
+        gss.split(x_data, y_data, groups=standort_id)
+        )
+
+    for i in range(25):
+        x_train, x_test = x_data[train_idx, :i+1], x_data[test_idx, :i+1]
+
+        y_train, y_test = y_data[train_idx], y_data[test_idx]
+
+        model.fit(x_train, y_train)
+        r2score = model.score(x_test, y_test)
+        roc_auc = roc_auc_score(y_test, model.predict_proba(x_test)[:, 1])
+        pr_auc = average_precision_score(
+                    (y_test == 0).astype(int),
+                    model.predict_proba(x_test)[:, 0]
+                    )
+
+        print(f"Features: {i+1}")
+        print(f"R2-Score: {r2score :3f}    ROC-AUC: {roc_auc :3f}   PR-AUC: {pr_auc :.3f}")
+        print("")
