@@ -3,12 +3,33 @@ All the functions for acquiring data for specified regions and preparing them fo
 """
 import json
 import os
+from datetime import datetime, timedelta
 import datetime as dt
 import numpy as np
 import requests
 from tqdm import tqdm
 import pandas as pd
 import geopandas as gp
+
+def datum(dec):
+    """
+    Get the date for a specified decade as done in the crossvertise website
+    dec : str -> decade
+    """
+    decades = [1]
+    days = [2]
+    for i in range(34):
+        if (-1)**i == 1:
+            decades.append(decades[-1] + 1)
+            days.append(days[-1] + 11)
+        else:
+            decades.append(decades[-1] + 1)
+            days.append(days[-1] + 10)
+    dec_days = {}
+    for i, elem in enumerate(decades):
+        dec_days[elem] = days[i]
+    day = dec_days[dec]
+    return str((datetime(2026, 1, 1) + timedelta(days = day - 1)).date())
 
 def find_mask(master_df, new_df):
     """
@@ -225,7 +246,10 @@ def load_area(name : str = 'None'):
     with open(f"datasets/{filename}.json", 'w') as f:
         json.dump(ooh_ads, f, indent = 4, sort_keys = True, ensure_ascii = False)
 
-    print(f"Data saved successfully to 'datasets/{filename}.json")
+    json_to_parquet(name, today_date)
+    os.remove(f'datasets/{filename}.json')
+
+    print(f"Data saved successfully to 'datasets/{filename}.parquet.gzip")
 
     return
 
@@ -236,11 +260,12 @@ def update_master(filename: str):
     such and expired ads are also noted
     filename : str -> file with new contents to be compared 
     """
+    name, date = filename.split('_')
 
-    master_df = pd.read_parquet("datasets/master.parquet.gzip")
+
+    master_df = pd.read_parquet(f"datasets/{name}_master.parquet.gzip")
     new_df = pd.read_parquet(f"datasets/{filename}.parquet.gzip")
 
-    date = filename.split('_')[1]
     expired_ads = len(master_df.loc[
             (master_df["termin"] < date) & (master_df['booked'] == 0),
             "booked"
@@ -277,7 +302,7 @@ def update_master(filename: str):
     master_df.last_checked = date
 
 
-    master_df.to_parquet("datasets/master.parquet.gzip", compression='gzip')
+    master_df.to_parquet(f"datasets/{name}_master.parquet.gzip", compression='gzip')
 
 
 
@@ -297,12 +322,12 @@ def prepare_data(name : str, date : str):
         if proceed == 'y':
 
             print("Process started!")
-    
+
         else:
             return print("Process aborted.")
 
     print(f"Load file: '{name}_{date}.json'...")
-    
+
 
     with open(f"datasets/{name}_{date}.json", 'r') as f:
         data = json.load(f)
@@ -376,3 +401,78 @@ def prepare_data(name : str, date : str):
     np.save(f"datasets/prepared_data/{name}_{date}.npy", np.column_stack((x_in, y, standort_id)))
 
     return print("Done! Data preparation finished.")
+
+def json_to_parquet(name : str, date : str):
+    """
+    Switch json files generated from load_area to parquet file format
+    name : str -> specify the area
+    date : str -> specify the snapshot date
+    """
+
+    with open(f"datasets/{name}_{date}.json", 'r') as f:
+        z_old = json.load(f)
+    df = pd.DataFrame(z_old).T
+    df.reset_index(inplace = True)
+    df.rename(columns= {'index' : 'id'}, inplace = True)
+    z_old = df
+
+    cols = ['id',
+        'decade',
+        'termin',
+        'booked',
+        'booked_at',
+        'last_checked',
+        'contacts',
+        'lighting',
+        'location',
+        'name',
+        'notAllowed',
+        'price',
+        'type',
+        'town']
+
+
+    master_data = []
+    for i, idx in enumerate(z_old['id']):
+        for j, elem in enumerate(z_old.iloc[i]['available']):
+            data = []
+            data.append(idx)
+            data.append(z_old.iloc[i]['available'][j][1])
+            data.append(datum(z_old.iloc[i]['available'][j][1]))
+            if z_old.iloc[i]['available'][j][0] == 1:
+                data.append(0)
+                data.append(np.nan)
+            else:
+                data.append(1)
+                data.append(date)
+            data.append(date)
+            data.append(z_old.iloc[i]['contacts'])
+            data.append(z_old.iloc[i]['lighting'])
+            data.append(z_old.iloc[i]['location'])
+            data.append(z_old.iloc[i]['name'])
+            data.append(z_old.iloc[i]['notAllowed'])
+            data.append(z_old.iloc[i]['price'])
+            data.append(z_old.iloc[i]['type'])
+            data.append(z_old.iloc[i]['location']['town'])
+            master_data.append(data)
+
+    new_df = pd.DataFrame(master_data, columns=cols)
+    new_df.to_parquet(f"datasets/{name}_{date}.parquet.gzip", compression = 'gzip')
+
+def all_files_to_parquet(name : str):
+    """
+    switch all json files for a specified area to parquet and remove the json afterwards
+    name : str -> area to switch the files
+    """
+    files = os.listdir("datasets")
+    files = [elem for elem in files if name in elem]
+    files = [elem for elem in files if 'json' in elem]
+    print(f"{len(files)} elements found")
+    files = [elem.replace('.json', '') for elem in files]
+    files = [elem.split('_') for elem in files]
+    for file in files:
+        name, date = file
+        print(f"Change {name}_{date}...")
+        json_to_parquet(name, date)
+        os.remove(f'datasets/{name}_{date}.json')
+    print("All files switched to parquet!")
