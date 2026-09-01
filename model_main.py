@@ -15,6 +15,7 @@ from sklearn.metrics import (
     )
 import matplotlib.pyplot as plt
 import joblib
+import pandas as pd
 from get_data import prepare_data
 
 
@@ -84,7 +85,7 @@ def _plot_bars(filename, r2, roc, pr, base):
     x_values = np.array([0, 1, 2.5, 3.5, 5, 6])
     x_labels = ['R2-Score', 'ROC-AUC', 'PR-AUC']
 
-    heights = np.array([r2.mean(), base, roc.mean(), 0.5, pr.mean(), 1 - base])
+    heights = np.array([r2.mean(), 1 - base, roc.mean(), 0.5, pr.mean(), base])
     errors = np.array([r2.std(), np.nan, roc.std(), np.nan, pr.std(), np.nan])
     colors = np.array(['tab:blue', 'black', 'tab:orange', 'black', 'tab:green', 'black'])
     ax.bar(x_values, heights, width = 0.5, color = colors)
@@ -115,7 +116,7 @@ def init_model(model_type : str = 'classifier', loadfile : str = 'None'):
         if model_type == 'classifier':
             model = RandomForestClassifier()
             return model
-        elif model_type == 'regressor':
+        if model_type == 'regressor':
             model = RandomForestRegressor()
             return model
         else:
@@ -132,16 +133,15 @@ def area_analysis(area : str, model_type : str = 'classifier'):
 
     model = init_model(model_type=model_type)
 
-    if f"{area}.npy" in os.listdir("datasets/prepared_data"):
-        data = np.load(f"datasets/prepared_data/{area}.npy")
-    elif f"{area}.json" in os.listdir("datasets"):
+    if f"{area}_master.parquet.gzip" in os.listdir("datasets/prepared_data"):
+        data = pd.read_parquet(f"datasets/prepared_data/{area}_master.parquet.gzip")
+    elif f"{area}_master.parquet.gzip" in os.listdir("datasets"):
         print("Preprocessed data not found! But raw data was found")
         preprocess = input("Do you want to prepare this data and then proceed? [y/n]")
 
         if preprocess == 'y':
-            name, date = area.split('_')
-            prepare_data(name = name, date = date)
-            data = np.load(f"datasets/prepared_data/{area}.npy")
+            prepare_data(f'{area}_master')
+            data = pd.read_parquet(f"datasets/prepared_data/{area}_master.parquet.gzip")
 
         else:
             return
@@ -149,14 +149,16 @@ def area_analysis(area : str, model_type : str = 'classifier'):
         print("Analysis stopped!")
         return
 
-    x_data, y_data, standort_id = _load_data(data)
+    # x_data, y_data, standort_id = _load_data(data)
+
+    x_data, y_data, standort_id = data.drop(columns=['id', 'booked']).to_numpy(), data['booked'].to_numpy(), data['id']
 
     x_train, x_test, y_train, y_test = train_test_split(x_data, y_data,
                                                         test_size=0.2, random_state=42)
 
     print(f"\033[95m{area}\033[0m: {len(np.unique(standort_id))} places")
     print(f"{len(standort_id)} samples")
-    print(f"Booking rate: {(1 - y_data.mean()) * 100 :.2f}%")
+    print(f"Booking rate: {(y_data.mean()) * 100 :.2f}%")
     print("")
 
     #Mixed split
@@ -190,14 +192,14 @@ def area_analysis(area : str, model_type : str = 'classifier'):
 
         roc_auc = roc_auc_score(y_test, model.predict_proba(x_test)[:, 1])
         pr_auc = average_precision_score(
-                (y_test == 0).astype(int),
-                model.predict_proba(x_test)[:, 0]
+                (y_test == 1).astype(int),
+                model.predict_proba(x_test)[:, 1]
                 )
         score_list[i] = model.score(x_test, y_test)
         roc_list[i] = roc_auc
         pr_list[i] = pr_auc
 
-    print(f"\033[92mGroupShuffle-Splits example\033[0m: ({len(y_train)} train / {len(y_test)} test)")
+    print(f"\033[92mGroupShuffle-Splits\033[0m: ({len(y_train)} train / {len(y_test)} test)")
     print(f"Training score = {model.score(x_train, y_train) :.3f}")
     print(f"Testing score = {model.score(x_test, y_test) :.3f}")
     _print_confusion_matrix(y_test, model.predict(x_test))
@@ -205,22 +207,17 @@ def area_analysis(area : str, model_type : str = 'classifier'):
 
     roc_auc = roc_auc_score(y_test, model.predict_proba(x_test)[:, 1])
     pr_auc = average_precision_score(
-            (y_test == 0).astype(int),
-            model.predict_proba(x_test)[:, 0]
+            (y_test == 1).astype(int),
+            model.predict_proba(x_test)[:, 1]
             )
     print(f"\033[94mROC-AUC\033[0m: {roc_auc:.3f}, \033[94mPR-AUC\033[0m: {pr_auc:.3f}")
-    _plot_pr_curve((y_test== 0).astype(int), model.predict_proba(x_test)[:, 0], area)
+    _plot_pr_curve((y_test== 1).astype(int), model.predict_proba(x_test)[:, 1], area)
     _plot_bars(area, score_list, roc_list, pr_list, (y_test == 1).mean())
     print("")
 
     feature_imp = model.feature_importances_
     print("\033[92mFeature importance:\033[0m")
-    cols = ['price', 'contacts', ' TKP', 'counts',
-                'price10m', 'contacts10m', 'TKP10m', 'counts10m',
-                'price50m', 'contacts50m', 'TKP50m', 'counts50m',
-                'price100m', 'contacts100m', 'TKP100m', 'counts100m',
-                'price250m', 'contacts250m', 'TKP250m', 'counts250m',
-                'price500m', 'contacts500m', 'TKP500m', 'counts500m', 'vorlauf']
+    cols = data.drop(columns=['id', 'booked']).keys()
 
     important_features = sorted(zip(feature_imp, cols), reverse=True)
     for wert, label in important_features:
@@ -247,9 +244,8 @@ def feature_analysis(area : str):
         preprocess = input("Do you want to prepare this data and then proceed? [y/n]")
 
         if preprocess == 'y':
-            name, date = area.split('_')
-            prepare_data(name = name, date = date)
-            data = np.load(f"datasets/prepared_data/{area}.npy")
+            prepare_data(f'{area}_master')
+            data = pd.read_parquet(f"datasets/prepared_data/{area}_master.parquet.gzip")
 
         else:
             return

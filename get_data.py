@@ -306,13 +306,13 @@ def update_master(filename: str):
 
 
 
-def prepare_data(name : str, date : str):
+def prepare_data(filename : str):
     """
     Data file stored in /datasets/ are loaded and prepared such that they can
     be used for further applications, i.e. Analysis, Regression, Classification
     """
 
-    file_present = f"{name}_{date}.npy" in os.listdir("datasets/prepared_data/")
+    file_present = f"{filename}.npy" in os.listdir("datasets/prepared_data/")
 
     if file_present:
 
@@ -326,79 +326,112 @@ def prepare_data(name : str, date : str):
         else:
             return print("Process aborted.")
 
-    print(f"Load file: '{name}_{date}.json'...")
+    print(f"Load file: '{filename}.parqet.gzip'...")
 
 
-    with open(f"datasets/{name}_{date}.json", 'r') as f:
-        data = json.load(f)
+    df = pd.read_parquet(f"datasets/{filename}.parquet.gzip")
 
     print("Transform data...")
 
-    df = pd.DataFrame(data).T
-    df.reset_index(inplace = True)
-    df.rename(columns= {'index' : 'id'}, inplace = True)
-
+    # df contains a row for every decade and every id, but for every id the points have
+    # to be selected only once, hence selecting only one decade
     points = gp.GeoDataFrame(
-    { 'id' : [id for id in df['id']]},
+    { 'id' : [id for id in df[df['decade'] == 34].id]},
     geometry = gp.points_from_xy(
-        [x['longitude'] for x in df['location']],
-        [x['latitude'] for x in df['location']]
+        [x['longitude'] for x in df[df['decade'] == 34].location],
+        [x['latitude'] for x in df[df['decade'] == 34].location]
         ),
         crs = 'EPSG:4326'
         )
-
     geo_frame = gp.GeoDataFrame(df.merge(points), geometry = 'geometry', crs = 'EPSG:4326')
     geo_frame = geo_frame.to_crs(25832)
 
-    cols = ['price', 'contacts', ' TKP', 'counts',
-            'price10m', 'contacts10m', 'TKP10m', 'counts10m',
-            'price50m', 'contacts50m', 'TKP50m', 'counts50m',
-            'price100m', 'contacts100m', 'TKP100m', 'counts100m',
-            'price250m', 'contacts250m', 'TKP250m', 'counts250m',
-            'price500m', 'contacts500m', 'TKP500m', 'counts500m']
+    cols = ['contacts0m', ' TKP0m', 'counts0m',
+            'contacts10m', 'TKP10m', 'counts10m',
+            'contacts50m', 'TKP50m', 'counts50m',
+            'contacts100m', 'TKP100m', 'counts100m',
+            'contacts250m', 'TKP250m', 'counts250m',
+            'contacts500m', 'TKP500m', 'counts500m',
+            'tkp', 'id']
 
     print("Search for nearby points...")
 
     total = []
-    for index in geo_frame['id']:
+    for index in geo_frame[geo_frame['decade'] == 34].id:
         id_list = []
         for radius in [0, 10, 50, 100, 250, 500]:
-            nearby_ooh = gp.sjoin(geo_frame,
-            geo_frame,
-            predicate='dwithin',
-            distance = radius,
-            how= 'left')
+            nearby_ooh = gp.sjoin(geo_frame[geo_frame['decade'] == 34],
+                geo_frame[geo_frame['decade'] == 34],
+                predicate='dwithin',
+                distance = radius,
+                how= 'left')
 
-            id_list.append(nearby_ooh[nearby_ooh['id_left'] == index]['price_right'].mean())
             id_list.append(nearby_ooh[nearby_ooh['id_left'] == index]['contacts_right'].mean())
             id_list.append((nearby_ooh[nearby_ooh['id_left'] == index]['price_right'] / nearby_ooh[nearby_ooh['id_left'] == index]['contacts_right']).mean() * 1000)
             id_list.append(len(nearby_ooh[nearby_ooh['id_left'] == index]))
+        id_list.append((nearby_ooh[nearby_ooh['id_left'] == index]['price_left'] / nearby_ooh[nearby_ooh['id_left'] == index]['contacts_left'] * 1000).mean())
+        id_list.append(index)
         total.append(id_list)
 
     test_df = pd.DataFrame(np.array(total), columns = cols)
 
-    print("Reshape into NumPy-Arrays...")
+    fullset = df.merge(test_df)
 
-    y = []
-    x = []
-    standort_id = []
-    arr_df = test_df.to_numpy()
-    for i in range(len(geo_frame)):
-        for j in range(len(geo_frame['available'][i])):
-            standort_id.append(geo_frame['id'][i])
-            y.append(np.array(geo_frame['available'][i])[j, 0])
-            x.append([arr_df[i], np.array(geo_frame['available'][i])[j, 1]])
+    heads = ['id', 'termin', 'vorlauf']
+    liste = []
+    for i in range(len(fullset)):
+        listee = []
+        listee.append(fullset.iloc[i].id)
+        listee.append(fullset.iloc[i].termin)
+        # if (fullset.iloc[i].booked) == 1:
+        #     listee.append((datetime.strptime(fullset.iloc[i]['termin'], '%Y-%m-%d') - datetime.strptime(fullset.iloc[i]['booked_at'], '%Y-%m-%d')).days)
+        # else:
+        listee.append((datetime.strptime(fullset.iloc[i]['termin'], '%Y-%m-%d') - datetime.strptime(fullset.iloc[i]['last_checked'], '%Y-%m-%d')).days)
+        liste.append(listee)
+    vorlauf = pd.DataFrame(liste, columns=heads)
 
-    x_in = np.array([
-        np.append(xx[0], xx[1])
-        for xx in x
-    ])
-    y = np.array(y)
+    data = fullset.merge(vorlauf)
+    new_df = data.drop(columns=['decade', 'termin',
+                                'booked_at', 'last_checked',
+                                'location', 'name',
+                                'notAllowed', 'town', 'price'])
+
+    lighting = []
+    for i, elem in enumerate(new_df.lighting):
+        if elem == 'B':
+            lighting.append(1)
+        else:
+            lighting.append(0)
+    typpe = []
+    for i, elem in enumerate(new_df.type):
+        if elem == 'GF':
+            typpe.append(1)
+        else:
+            typpe.append(0)
+
+    new_df['lighting'] = lighting
+    new_df['type'] = typpe
+
+    # y = []
+    # x = []
+    # standort_id = []
+    # arr_df = test_df.to_numpy()
+    # for i in range(len(geo_frame)):
+    #     for j in range(len(geo_frame['available'][i])):
+    #         standort_id.append(geo_frame['id'][i])
+    #         y.append(np.array(geo_frame['available'][i])[j, 0])
+    #         x.append([arr_df[i], np.array(geo_frame['available'][i])[j, 1]])
+
+    # x_in = np.array([
+    #     np.append(xx[0], xx[1])
+    #     for xx in x
+    # ])
+    # y = np.array(y)
 
 
-    print(f"Save to 'datasets/prepared_data/{name}_{date}.npy'...")
+    print(f"Save to 'datasets/prepared_data/{filename}.parquet.gzip'...")
 
-    np.save(f"datasets/prepared_data/{name}_{date}.npy", np.column_stack((x_in, y, standort_id)))
+    new_df.to_parquet(f"datasets/prepared_data/{filename}.parquet.gzip")
 
     return print("Done! Data preparation finished.")
 
