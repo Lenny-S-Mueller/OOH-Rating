@@ -3,6 +3,7 @@ PlottingForPaper.ipynb
 test.bat
 TEST.csv
 hamburg_analysis.pdf
+hamburg_booking_probability_model.joblib
 
 #directories
 .claude
